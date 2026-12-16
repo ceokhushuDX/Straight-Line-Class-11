@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Straight Lines Interactive Lab</title>
+<title>Straight Lines Lab · Chapter Course</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:wght@500;700&display=swap">
@@ -33,61 +33,55 @@ body{margin:0;min-height:100vh;background:
 a{color:var(--accent);transition:color .2s var(--ease)}
 :focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:8px}
 ::selection{background:var(--accent);color:var(--accent-ink)}
-
 .top{position:sticky;top:0;z-index:20;background:rgba(19,26,44,.82);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--rule)}
-.top-in{max-width:840px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:12px;height:58px;padding:0 18px}
+.top-in{max-width:880px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:12px;height:58px;padding:0 18px}
 .brand{display:flex;align-items:center;gap:10px;font-family:var(--f-display);font-weight:700;font-size:18px;color:var(--ink);text-decoration:none}
 .brand-mark{width:28px;height:28px;border-radius:8px;background:var(--accent-soft);display:grid;place-items:center;color:var(--accent);font-weight:700}
 .brand span{color:var(--muted);font-weight:500}
-.top select{font:500 14px var(--f-body);color:var(--ink);background:var(--surface2);border:1px solid var(--rule);border-radius:10px;padding:7px 10px;max-width:280px;cursor:pointer;transition:border-color .2s}
-.top select:hover{border-color:var(--accent)}
-@media(max-width:560px){.brand span{display:none}}
-
+.top select{font:500 14px var(--f-body);color:var(--ink);background:var(--surface2);border:1px solid var(--rule);border-radius:10px;padding:7px 10px;max-width:300px;cursor:pointer}
 main{padding:28px 18px 80px}
-#app{max-width:760px;margin:0 auto}
+#app{max-width:800px;margin:0 auto}
 .anim>*{animation:fadeUp .45s var(--ease) both}
 .anim>*:nth-child(2){animation-delay:.04s}
 .anim>*:nth-child(3){animation-delay:.08s}
 @keyframes fadeUp{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
-
 .hero{padding:18px 0 8px}
 .eyebrow{font:600 12px var(--f-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin:0 0 10px}
 h1{font-family:var(--f-display);font-weight:700;letter-spacing:-.03em;line-height:1.05;margin:0 0 14px}
 .hero h1{font-size:clamp(42px,8vw,64px)}
 .hero h1 span{background:linear-gradient(90deg,var(--accent),var(--l2));-webkit-background-clip:text;background-clip:text;color:transparent}
-.lede{font-size:18px;color:var(--muted);max-width:60ch;margin:0 0 22px}
+.lede{font-size:18px;color:var(--muted);max-width:62ch;margin:0 0 22px}
 .overall{display:flex;align-items:center;gap:14px;padding:16px 18px;border:1px solid var(--rule);border-radius:16px;background:var(--surface);box-shadow:var(--shadow)}
 .overall .lbl{font:600 12px var(--f-mono);text-transform:uppercase;letter-spacing:.08em;color:var(--muted);white-space:nowrap}
 .bar{flex:1;height:8px;border-radius:8px;background:var(--surface2);overflow:hidden}
 .bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--accent),var(--good));border-radius:8px;transition:width .6s var(--ease)}
-.num{font:600 13px var(--f-mono);color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+.num{font:600 13px var(--f-mono);color:var(--muted);white-space:nowrap}
 .unit{margin-top:34px}
 .unit-h{font:700 20px var(--f-display);margin:0 0 14px;display:flex;align-items:baseline;gap:10px}
 .unit-h span{font:600 12px var(--f-mono);color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
-.scard{display:flex;flex-direction:column;gap:6px;padding:18px 20px;border-radius:16px;background:var(--surface);border:1px solid var(--rule);text-decoration:none;color:var(--ink);transition:transform .25s var(--ease),border-color .25s,box-shadow .25s;box-shadow:var(--shadow)}
-.scard:hover{transform:translateY(-3px);border-color:var(--accent);box-shadow:0 14px 40px rgba(0,0,0,.4)}
+.scard{display:flex;flex-direction:column;gap:6px;padding:18px 20px;border-radius:16px;background:var(--surface);border:1px solid var(--rule);text-decoration:none;color:var(--ink);transition:transform .25s var(--ease),border-color .25s;box-shadow:var(--shadow)}
+.scard:hover{transform:translateY(-3px);border-color:var(--accent)}
 .snum{font:600 12px var(--f-mono);color:var(--accent);letter-spacing:.06em;text-transform:uppercase}
 .stitle{font:700 18px/1.25 var(--f-display)}
 .ssub{color:var(--muted);font-size:14.5px;line-height:1.5}
 .prog{margin-top:auto;padding-top:10px;display:flex;align-items:center;gap:10px;font:500 12.5px var(--f-mono);color:var(--muted)}
 .prog .bar{height:6px}
-
 .back{display:inline-flex;align-items:center;gap:6px;font-weight:700;text-decoration:none;color:var(--muted);margin:2px 0 16px}
 .back:hover{color:var(--accent)}
 .shead h1{font-size:clamp(30px,6vw,44px)}
 .ssub2{color:var(--muted);margin:0 0 18px;font-size:16px}
-.tabs{display:flex;gap:6px;border-bottom:1px solid var(--rule);margin-bottom:6px}
+.tabs{display:flex;gap:6px;border-bottom:1px solid var(--rule);margin-bottom:6px;flex-wrap:wrap}
 .tabs a{padding:10px 16px;text-decoration:none;color:var(--muted);font-weight:700;border-bottom:2px solid transparent;margin-bottom:-1px;transition:color .2s,border-color .2s}
 .tabs a:hover{color:var(--ink)}
 .tabs a.on{color:var(--ink);border-color:var(--accent)}
 .sprog{display:flex;align-items:center;gap:12px;margin:16px 0 4px;font:500 13px var(--f-mono);color:var(--muted)}
-
 .theory h2{font:700 25px/1.2 var(--f-display);letter-spacing:-.01em;margin:44px 0 10px;padding-top:16px;border-top:1px solid var(--rule)}
 .theory h2:first-child{border-top:0;margin-top:14px;padding-top:0}
-.theory p{margin:10px 0;max-width:68ch;color:var(--ink)}
-.theory ul{padding-left:22px}
+.theory h3{font:700 19px var(--f-display);margin:26px 0 6px}
+.theory p{margin:10px 0;max-width:70ch}
+.theory ul,.theory ol{padding-left:22px}
 .theory li{margin:6px 0}
 .box{margin:20px 0;padding:18px 20px;border-radius:14px;border:1px solid var(--rule);background:var(--surface)}
 .box-l{font:600 11.5px var(--f-mono);text-transform:uppercase;letter-spacing:.1em;color:var(--muted)}
@@ -95,12 +89,14 @@ h1{font-family:var(--f-display);font-weight:700;letter-spacing:-.03em;line-heigh
 .box.thm{background:var(--accent-soft);border-color:transparent}.box.thm .box-l{color:var(--accent)}
 .box.trap{background:var(--bad-soft);border-color:transparent}.box.trap .box-l{color:var(--bad)}
 .box.tip{background:var(--warn-soft);border-color:transparent}.box.tip .box-l{color:var(--warn)}
+.step{margin:12px 0;padding:12px 16px;border-left:3px solid var(--accent);background:var(--surface2);border-radius:10px}
+.step b{color:var(--accent)}
+.revbox{background:var(--surface);border:1px solid var(--rule);border-radius:16px;padding:18px 22px;margin-top:10px}
 .go{margin-top:44px;padding:22px 24px;border-radius:16px;background:var(--surface);border:1px solid var(--rule);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;box-shadow:var(--shadow)}
 .go p{margin:0;font-weight:700}
-
-.dots{display:flex;flex-wrap:wrap;gap:7px;margin:20px 0 10px}
-.dot{width:38px;height:38px;border-radius:11px;border:1.5px solid var(--rule);background:var(--surface);color:var(--muted);font:700 13px var(--f-mono);cursor:pointer;position:relative;transition:transform .15s var(--ease),border-color .2s,background .2s,color .2s}
-.dot:hover{transform:translateY(-2px);color:var(--ink);border-color:var(--muted)}
+.dots{display:flex;flex-wrap:wrap;gap:6px;margin:20px 0 10px}
+.dot{width:36px;height:36px;border-radius:10px;border:1.5px solid var(--rule);background:var(--surface);color:var(--muted);font:700 12.5px var(--f-mono);cursor:pointer;position:relative}
+.dot:hover{color:var(--ink);border-color:var(--muted)}
 .dot::after{content:"";position:absolute;left:50%;bottom:-7px;width:14px;height:3px;margin-left:-7px;border-radius:3px}
 .dot.l1::after{background:var(--l1)}.dot.l2::after{background:var(--l2)}.dot.l3::after{background:var(--l3)}
 .dot.cur{border-color:var(--ink);color:var(--ink)}
@@ -108,16 +104,16 @@ h1{font-family:var(--f-display);font-weight:700;letter-spacing:-.03em;line-heigh
 .dot.hint{background:var(--warn-soft);border-color:var(--warn);color:var(--warn)}
 .dot.missed{background:var(--bad-soft);border-color:var(--bad);color:var(--bad)}
 .legend{font-size:13px;color:var(--muted);margin:0 0 18px}
-.qcard{background:var(--surface);border:1px solid var(--rule);border-radius:18px;padding:24px 26px;box-shadow:var(--shadow);transition:border-color .3s}
+.qcard{background:var(--surface);border:1px solid var(--rule);border-radius:18px;padding:24px 26px;box-shadow:var(--shadow)}
 @media(max-width:520px){.qcard{padding:18px 16px}}
 .qhead{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;margin-bottom:14px}
 .qno{font:700 15px var(--f-display);margin-right:auto}
 .qtype{font:600 12px var(--f-mono);color:var(--muted);background:var(--surface2);padding:4px 10px;border-radius:999px}
 .stem{font-size:18.5px;line-height:1.7;overflow-x:auto}
 .opts{display:grid;gap:9px;margin:18px 0 6px}
-.opt{display:flex;align-items:center;gap:12px;width:100%;text-align:left;padding:11px 14px;border:1.5px solid var(--rule);border-radius:13px;background:var(--surface2);color:var(--ink);font:400 17px var(--f-body);cursor:pointer;min-height:54px;transition:border-color .2s,background .2s,transform .15s var(--ease)}
-.opt:hover:not(:disabled){border-color:var(--accent);transform:translateX(3px)}
-.opt .ol{flex:none;width:30px;height:30px;border-radius:9px;display:grid;place-items:center;font:700 13px var(--f-mono);background:var(--bg);color:var(--muted);transition:background .2s}
+.opt{display:flex;align-items:center;gap:12px;width:100%;text-align:left;padding:11px 14px;border:1.5px solid var(--rule);border-radius:13px;background:var(--surface2);color:var(--ink);font:400 17px var(--f-body);cursor:pointer;min-height:54px;transition:border-color .2s,background .2s}
+.opt:hover:not(:disabled){border-color:var(--accent)}
+.opt .ol{flex:none;width:30px;height:30px;border-radius:9px;display:grid;place-items:center;font:700 13px var(--f-mono);background:var(--bg);color:var(--muted)}
 .opt .ot{min-width:0;overflow-x:auto}
 .opt.chosen{border-color:var(--accent);background:var(--accent-soft)}
 .opt.chosen .ol{background:var(--accent);color:var(--accent-ink)}
@@ -128,38 +124,41 @@ h1{font-family:var(--f-display);font-weight:700;letter-spacing:-.03em;line-heigh
 .opt:disabled{cursor:default}
 .nf{display:flex;align-items:center;gap:12px;margin:18px 0 4px;flex-wrap:wrap}
 .nl{font-weight:700}
-.nf input{font:500 18px var(--f-mono);padding:11px 14px;border-radius:12px;border:1.5px solid var(--rule);background:var(--surface2);color:var(--ink);width:18ch;max-width:100%;transition:border-color .2s,box-shadow .2s;outline:none}
+.nf input{font:500 18px var(--f-mono);padding:11px 14px;border-radius:12px;border:1.5px solid var(--rule);background:var(--surface2);color:var(--ink);width:18ch;max-width:100%;outline:none}
 .nf input:focus{border-color:var(--accent);box-shadow:0 0 0 4px var(--accent-soft)}
 .nf input:disabled{opacity:.6}
 .actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px;align-items:center}
-.btn{font:700 15.5px var(--f-body);padding:10px 18px;border-radius:11px;border:1.5px solid transparent;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:6px;min-height:44px;transition:transform .15s var(--ease),filter .2s,border-color .2s,background .2s}
-.btn:hover:not(:disabled){transform:translateY(-1px)}
-.btn:active:not(:disabled){transform:translateY(0) scale(.98)}
+.btn{font:700 15.5px var(--f-body);padding:10px 18px;border-radius:11px;border:1.5px solid transparent;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:6px;min-height:44px}
 .btn:disabled{opacity:.4;cursor:default}
 .btn.primary{background:var(--accent);color:var(--accent-ink)}
-.btn.primary:hover:not(:disabled){filter:brightness(1.1)}
 .btn.ghost{background:transparent;color:var(--ink);border-color:var(--rule)}
 .btn.ghost:hover:not(:disabled){border-color:var(--accent);color:var(--accent)}
 .btn.small{font-size:14px;padding:6px 12px;min-height:38px}
 .linkbtn{background:none;border:0;font:700 14px var(--f-body);color:var(--muted);cursor:pointer;margin-left:auto;padding:6px}
 .linkbtn:hover{color:var(--bad)}
-.msg{margin-top:16px;padding:11px 15px;border-radius:12px;font-weight:700;animation:fadeUp .3s var(--ease) both}
+.msg{margin-top:16px;padding:11px 15px;border-radius:12px;font-weight:700}
 .msg.good{background:var(--good-soft);color:var(--good)}
 .msg.bad{background:var(--bad-soft);color:var(--bad)}
 .msg.info{background:var(--accent-soft);color:var(--accent)}
-.hint-box{margin-top:14px;padding:12px 15px;border-radius:12px;border:1px dashed var(--warn);background:var(--warn-soft);animation:fadeUp .3s var(--ease) both}
+.hint-box{margin-top:14px;padding:12px 15px;border-radius:12px;border:1px dashed var(--warn);background:var(--warn-soft)}
 .hint-box b{color:var(--warn);font:600 11.5px var(--f-mono);text-transform:uppercase;letter-spacing:.1em;display:block;margin-bottom:2px}
 .sol{margin-top:18px;padding-top:16px;border-top:1px solid var(--rule)}
 .sol summary{cursor:pointer;font-weight:700;color:var(--accent);margin-bottom:10px;list-style:none}
-.sol summary::before{content:"▸ ";transition:transform .2s}
+.sol summary::before{content:"▸ "}
 .sol[open] summary::before{content:"▾ "}
-.solbody{overflow-x:auto;background:var(--surface2);border-radius:12px;padding:12px 16px;animation:fadeUp .3s var(--ease) both}
+.solbody{overflow-x:auto;background:var(--surface2);border-radius:12px;padding:12px 16px}
 .endbar{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px;padding-top:18px;border-top:1px solid var(--rule);align-items:center}
 .pager{display:flex;justify-content:space-between;gap:12px;margin-top:36px;padding-top:18px;border-top:1px solid var(--rule);font-weight:700}
-.pager a{text-decoration:none;color:var(--muted);transition:color .2s}
+.pager a{text-decoration:none;color:var(--muted)}
 .pager a:hover{color:var(--accent)}
-.kbd{font:600 12px var(--f-mono);color:var(--muted);border:1px solid var(--rule);border-radius:6px;padding:1px 6px}
 .hintline{margin-top:20px;font-size:13.5px;color:var(--muted)}
+.labwrap{display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
+#cv{width:100%;max-width:560px;height:auto;aspect-ratio:1/1;background:var(--surface);border:1px solid var(--rule);border-radius:16px;touch-action:none;cursor:crosshair;justify-self:center}
+.readout{background:var(--surface);border:1px solid var(--rule);border-radius:16px;padding:16px 18px;font-size:15px}
+.readout .row{display:flex;justify-content:space-between;gap:12px;padding:6px 0;border-bottom:1px solid var(--rule)}
+.readout .row:last-child{border-bottom:0}
+.readout .k{color:var(--muted)}
+.readout .v{font-family:var(--f-mono);font-weight:700;text-align:right}
 .errbox{padding:18px;border-radius:14px;background:var(--bad-soft);color:var(--bad);font-weight:700}
 </style>
 </head>
@@ -177,214 +176,411 @@ h1{font-family:var(--f-display);font-weight:700;letter-spacing:-.03em;line-heigh
 <script>
 const R = String.raw;
 const CFG = {
-  key: "straight-lines-lab-v4",
+  key: "straight-lines-course-v5",
   units: ["Coordinates and distance", "Forms of a line", "Distances and angles",
-          "Families and concurrency", "Position and reflection", "Locus and JEE problems"]
+          "Families and concurrency", "Position and reflection", "Locus and JEE problems"],
+  perSession: 25
 };
 const LV = ["", "JEE Main", "JEE Main (hard)", "JEE Advanced"];
 const M = (l, src, s, o, a, h, x) => ({ l, src, t: "m", s, o, a, h, x });
 const N = (l, src, s, a, h, x) => ({ l, src, t: "n", s, a, h, x });
 
-const S = [
-{
-  id: 1, unit: 0, title: "Distance, section and area",
-  sub: "Distance, centroid, area, circumcentre and counting points",
-  theory: [
-R`<h2>Distance between two points</h2>
-<p>The distance between $A(x_1,y_1)$ and $B(x_2,y_2)$ comes from Pythagoras applied to the right triangle formed by the horizontal and vertical differences.</p>
-$$AB=\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}$$
-<div class="box thm"><span class="box-l">Key idea</span><p class="box-t">Distance does not depend on the order of the points</p><p>Squaring removes the sign of each difference, so $AB=BA$ always.</p></div>`,
-R`<h2>Section formula</h2>
-<p>The point $P$ dividing $AB$ internally in the ratio $m:n$, measured from $A$, takes a weighted average. Note that $m$ multiplies the coordinates of $B$.</p>
-$$P\left(\frac{mx_2+nx_1}{m+n},\ \frac{my_2+ny_1}{m+n}\right)$$
-<p>For external division the denominator becomes $m-n$ and the ratio may be negative.</p>
-<div class="box trap"><span class="box-l">Common mistake</span><p>Swapping $m$ and $n$ gives the point nearer to the other endpoint. Always check which end the ratio is measured from.</p></div>`,
-R`<h2>Centroid, area and collinearity</h2>
-<p>The centroid of a triangle is the average of its three vertices. The area of a triangle with vertices $(x_i,y_i)$ is:</p>
-$$\Delta=\frac{1}{2}\left|x_1(y_2-y_3)+x_2(y_3-y_1)+x_3(y_1-y_2)\right|$$
-<p>Three points are collinear exactly when this area is zero.</p>
-<div class="box tip"><span class="box-l">Exam tip</span><p>For collinearity questions, the area formula is usually faster than comparing slopes.</p></div>`
-  ],
-  qs: [
-    N(2, "JEE Main 2020 PYQ", R`Let $A(1,0)$, $B(6,2)$ and $C\left(\frac32,6\right)$ be the vertices of triangle $ABC$. A point $P$ inside the triangle makes triangles $APC$, $APB$ and $BPC$ of equal area. Find the length of $PQ$, where $Q=\left(-\frac76,-\frac13\right)$.`, 5, R`Equal areas force $P$ to be the centroid.`, R`$$P=\left(\tfrac{17}{6},\tfrac83\right),\quad PQ=\sqrt{4^2+3^2}=5$$`),
-    M(3, "JEE Main 2025 PYQ", R`A triangle $PQR$ has vertices $P(5,4)$, $Q(-2,4)$ and $R(a,b)$ with area $35$. Its orthocentre is $O\left(2,\frac{14}{5}\right)$ and its centroid is $C(c,d)$. Find $c+2d$.`, [R`$\frac83$`, R`$\frac72$`, R`$2$`, R`$3$`], 3, R`$PQ$ is horizontal, so the altitude from $R$ is vertical. Use the orthocentre to find $a$ and $b$.`, R`$|PQ|=7$ gives $|b-4|=10$. The altitude from $R$ is $x=2$, so $a=2$. Since $PO\perp QR$, $b=-6$. Then $C=\left(\frac53,\frac23\right)$ and $c+2d=3$.`),
-    M(2, "JEE Main 2026 PYQ", R`Let $A(1,2)$ and $C(-3,-6)$ be diagonally opposite vertices of a rhombus whose sides $AD$ and $BC$ are parallel to the line $7x-y=14$. If $B(\alpha,\beta)$ and $D(\gamma,\delta)$ are the other two vertices, find $|\alpha+\beta+\gamma+\delta|$.`, [R`$9$`, R`$3$`, R`$6$`, R`$1$`], 2, R`The diagonals bisect each other at right angles, so $B$ and $D$ lie on the line through the midpoint of $AC$ perpendicular to $AC$.`, R`$B=\left(-\frac73,-\frac43\right)$ and $D=\left(\frac13,-\frac83\right)$. Their coordinate sum is $-6$, so the answer is $6$.`),
-    N(2, "JEE Main 2021 PYQ", R`The lines $x-y+1=0$, $x-2y+3=0$ and $2x-5y+11=0$ are the mid-points of the sides of a triangle $ABC$. Find the area of triangle $ABC$.`, 6, R`The three lines meet in pairs at the midpoints of the sides.`, R`Midpoints are $(1,2)$, $(2,3)$ and $(7,5)$. Their triangle has area $\frac32$, so $\Delta ABC=4\cdot\frac32=6$.`),
-    N(3, "JEE Main 2021 PYQ", R`Triangle $ABC$ has vertices $A(-2,3)$, $B(1,9)$ and $C(3,8)$. A line $L$ passes through the circumcentre of $ABC$, bisects $BC$ and meets the $y$-axis at $\left(0,\frac{\alpha}{2}\right)$. Find $\alpha$.`, 9, R`Find the circumcentre first, then the midpoint of $BC$.`, R`Circumcentre $\left(\frac12,\frac{11}2\right)$, midpoint of $BC$ is $\left(2,\frac{17}{2}\right)$. The line is $y=2x+\frac92$, so $\frac\alpha2=\frac92$ and $\alpha=9$.`),
-    N(3, "JEE Main 2023 PYQ", R`Let $C(\alpha,\beta)$ be the circumcentre of the triangle formed by the lines $4x+3y=69$, $4y-3x=17$ and $x+7y=61$. Find $(\alpha-\beta)^2+\alpha+\beta$.`, 17, R`Find the three vertices first, then use equal distances.`, R`Vertices are $(9,11)$, $(12,7)$ and $(5,8)$. The circumcentre is $\left(\frac{17}{2},\frac{15}{2}\right)$, so the value is $1+16=17$.`),
-    N(3, "JEE Main 2023 PYQ", R`Triangle $OAB$ is formed by the $x$-axis, the $y$-axis and $3x+4y=60$. Let $P(a,b)$ lie strictly inside this triangle, where $a$ is an integer and $b$ is a multiple of $a$. How many such points $P$ are there?`, 31, R`Write $b=ka$ with $k\ge1$ and count integers $a\ge1$ with $a(4k+3)<60$.`, R`For $k=1,\dots,6$ the counts are $8,5,3,3,2,2$. For each of $k=7,\dots,14$ there is only $a=1$, giving $8$ more. The total is $31$.`),
-    M(2, "Module Ex 3(A) · JEE Adv level", R`Let $P\equiv\left(\frac1{x_p},p\right)$, $Q\equiv\left(\frac1{x_q},q\right)$, $R\equiv\left(\frac1{x_r},r\right)$, where $x_k\ne0$ is the $k$th term of a harmonic progression. Then:`, [R`$\text{Area}(\Delta PQR)=\frac{p^2q^2r^2}{2}\sqrt{(p-q)^2+(q-r)^2+(r-p)^2}$`, R`$\Delta PQR$ is a right-angled triangle`, R`$P,Q,R$ are collinear`, R`None of these`], 2, R`The reciprocals of a harmonic progression form an arithmetic progression.`, R`$\frac1{x_k}=A+(k-1)D$, so every point satisfies $x=A-D+Dy$. All three points lie on one line.`),
-    M(2, "JEE Main 2020 PYQ", R`Let $A(a,0)$, $B(b,2b+1)$ and $C(0,b)$, $b\ne0,1$, be points such that the area of triangle $ABC$ is $1$ square unit. Then the sum of all possible values of $a$ is:`, [R`$\frac{-2b^2}{b+1}$`, R`$\frac{2b}{b+1}$`, R`$\frac{2b^2}{b+1}$`, R`$\frac{-2b}{b+1}$`], 0, R`Use the determinant form of the area and split into the two signs.`, R`The area condition gives $a(b+1)+b^2=\pm2$. The two values of $a$ sum to $\frac{-2b^2}{b+1}$.`),
-    M(2, "JEE Main 2022 PYQ", R`In an isosceles triangle $ABC$, the vertex $A$ is $(6,1)$ and the base $BC$ lies on $2x+y=4$. Let $B$ lie on $x+3y=7$. If $(\alpha,\beta)$ is the centroid of $\triangle ABC$, then $15(\alpha+\beta)$ is equal to:`, [R`$39$`, R`$41$`, R`$51$`, R`$63$`], 2, R`The altitude from $A$ is perpendicular to $BC$ and passes through the midpoint of $BC$.`, R`$B=(1,2)$, the midpoint of $BC$ is $\left(\frac{12}{5},-\frac45\right)$, so $C=\left(\frac{19}{5},-\frac{18}{5}\right)$. The centroid is $\left(\frac{18}{5},-\frac15\right)$ and $15\cdot\frac{17}{5}=51$.`),
-    M(2, "JEE Main 2022 PYQ", R`Two sides of a triangle lie on $x-2y+1=0$ and $2x-y-1=0$, and its orthocentre is $\left(\frac73,\frac73\right)$. Find the distance of the origin from the centroid of the triangle.`, [R`$\sqrt2$`, R`$2$`, R`$2\sqrt2$`, R`$4$`], 2, R`The two given sides meet at $A(1,1)$. Find the other two vertices using the altitudes through the orthocentre.`, R`The other vertices are $B=(3,2)$ and $C=(2,3)$. The centroid is $(2,2)$, at distance $2\sqrt2$ from the origin.`),
-    M(3, "JEE Main 2022 PYQ", R`Let $A(\alpha,-2)$, $B(\alpha,6)$ and $C\left(\frac\alpha4,-2\right)$ be the vertices of a triangle $ABC$. If $\left(5,\frac\alpha4\right)$ is its circumcentre, which statement is NOT correct about $ABC$?`, [R`Area is $24$`, R`Perimeter is $25$`, R`Circumradius is $5$`, R`Inradius is $2$`], 1, R`A right angle at $A$ means the circumcentre is the midpoint of the hypotenuse.`, R`The circumcentre has $y=2$, so $\alpha=8$. The sides are $8$, $6$ and $10$: area $24$, perimeter $24$, circumradius $5$, inradius $2$. So the perimeter claim is false.`),
-    M(3, "Module Ex 3(A) · JEE Adv level", R`If $\begin{vmatrix}2a&x_1&y_1\\2b&x_2&y_2\\2c&x_3&y_3\end{vmatrix}=\frac{abc}{2}\ne0$, then the area of the triangle with vertices $\left(\frac{x_1}{a},\frac{y_1}{a}\right)$, $\left(\frac{x_2}{b},\frac{y_2}{b}\right)$, $\left(\frac{x_3}{c},\frac{y_3}{c}\right)$ is:`, [R`$\frac{abc}{4}$`, R`$\frac{abc}{8}$`, R`$\frac14$`, R`$\frac18$`], 3, R`Factor $\frac1a,\frac1b,\frac1c$ out of the rows and move the column $(2a,2b,2c)$ to the end.`, R`The determinant with last column $(a,b,c)$ equals $\frac{abc}{4}$, so the area is $\frac12\cdot\frac{1}{abc}\cdot\frac{abc}{4}=\frac18$.`),
-    M(2, "Module Ex 3(A) · JEE Adv level", R`If $C$ is the reflection of $A(1,2)$... ` , [R`$1$`, R`$3$`, R`$4$`, R`$5$`], 0, R`Use the property that the orthocentre of $\triangle BHC$ is $A$.`, R`The orthocentre of $BHC$ is $A=(0,0)$, so $p^2+q^2+2p+2q+1=1$.`),
-    N(2, "Module practice", R`$P(x,y)$ is a lattice point if $x,y\in\mathbb N$. If the number of lattice points inside the triangle formed by $x+y=10$ and the coordinate axes is $m(m+5)$, find $m$.`, 4, R`Count points with $x,y\ge1$ and $x+y\le9$.`, R`There are $1+2+\cdots+8=36$ such points. $m(m+5)=36$ gives $m=4$.`),
-    N(2, "Module practice", R`The quadrilateral $ABCD$ has vertices $A(1,1)$, $B(7,-3)$, $C(12,2)$ and $D(7,21)$ and area $\Delta$. Find the sum of the digits of $\Delta$.`, 6, R`Use the shoelace formula.`, R`The shoelace sum is $264$, so $\Delta=132$ and $1+3+2=6$.`),
-    N(2, "Module practice", R`$ABCD$ is a square with adjacent vertices $A$ and $B$ on the positive $x$-axis and $y$-axis. If $C$ has coordinates $(4,7)$, find the area of $ABCD$.`, 25, R`$BC$ is $AB$ rotated by $90^\circ$.`, R`$B=(0,4)$ and $A=(3,0)$. The side is $AB=5$, so the area is $25$.`)
-  ]
-},
-{
-  id: 2, unit: 1, title: "Slope and forms of a line",
-  sub: "Slope, intercepts, perpendicular lines and pairs of lines",
-  theory: [
-R`<h2>Slope of a line</h2>
-<p>The slope measures steepness. If the line makes angle $\theta$ with the positive $x$-axis, then $m=\tan\theta$.</p>
-$$m=\frac{y_2-y_1}{x_2-x_1}=-\frac{a}{b}\quad\text{for } ax+by+c=0$$
-<div class="box thm"><span class="box-l">Key idea</span><p class="box-t">Parallel lines have equal slopes; perpendicular lines satisfy $m_1m_2=-1$</p></div>`,
-R`<h2>Standard forms</h2>
-<ul>
-<li>Point-slope: $y-y_1=m(x-x_1)$</li>
-<li>Slope-intercept: $y=mx+c$</li>
-<li>Intercept form: $\dfrac{x}{a}+\dfrac{y}{b}=1$, with intercepts $a$ and $b$</li>
-<li>General form: $ax+by+c=0$</li>
-</ul>
-<div class="box tip"><span class="box-l">Exam tip</span><p>A line parallel to $ax+by+c=0$ is $ax+by+k=0$. A perpendicular line is $bx-ay+k=0$. Only the constant changes, and you find it by substituting the given point.</p></div>`
-  ],
-  qs: [
-    M(2, "Module Ex 3(A) · JEE Adv level", R`If the sum of the slopes of the lines $x^2-2cxy-7y^2=0$ is four times their product, then $c$ has the value:`, [R`$1$`, R`$-1$`, R`$2$`, R`$-2$`], 2, R`Write the slope equation $7m^2+2cm-1=0$ and use the sum and product of its roots.`, R`The sum of slopes is $-\frac{2c}{7}$ and the product is $-\frac17$. So $-\frac{2c}{7}=-\frac47$, giving $c=2$.`),
-    M(2, "Module Ex 3(A) · JEE Adv level", R`If one of the lines given by $6x^2-xy+4cy^2=0$ is $3x+4y=0$, then $c=$`, [R`$-3$`, R`$-1$`, R`$3$`, R`$1$`], 0, R`Substitute $y=-\frac34x$ into the equation.`, R`$6+\frac34+\frac94c=0$ gives $c=-3$.`),
-    M(2, "JEE Main 2024 PYQ", R`The portion of the line $4x+5y=20$ in the first quadrant is trisected by the lines $L_1$ and $L_2$ passing through the origin. The tangent of an angle between $L_1$ and $L_2$ is:`, [R`$\frac85$`, R`$\frac{25}{41}$`, R`$\frac25$`, R`$\frac{30}{41}$`], 3, R`Find the trisection points on the segment joining $(5,0)$ and $(0,4)$.`, R`The trisection points are $\left(\frac{10}3,\frac43\right)$ and $\left(\frac53,\frac83\right)$, with slopes $\frac25$ and $\frac85$. Then $\tan\theta=\left|\frac{\frac85-\frac25}{1+\frac{16}{25}}\right|=\frac{30}{41}$.`),
-    M(3, "JEE Main 2023 PYQ", R`A straight line cuts off intercepts $OA=a$ and $OB=b$ on the positive $x$-axis and $y$-axis. The perpendicular from $O$ to the line makes an angle $\frac\pi6$ with the positive $y$-axis, and the area of $\triangle OAB$ is $\frac{98}{3}\sqrt3$. Then $a^2-b^2$ is equal to:`, [R`$\frac{392}{3}$`, R`$196$`, R`$\frac{196}{3}$`, R`$98$`], 0, R`The normal direction gives $a=\sqrt3\,b$.`, R`With $a=\sqrt3\,b$ and $\frac{ab}{2}=\frac{98\sqrt3}{3}$, we get $b^2=\frac{196}{3}$ and $a^2=196$, so $a^2-b^2=\frac{392}{3}$.`),
-    M(3, "JEE Main 2025 PYQ", R`The straight line $x+by+c=0$ forms with the coordinate axes a triangle of area $48$. The perpendicular from the origin to this line makes an angle $45^\circ$ with the positive $x$-axis. Find $b^2+c^2$.`, [R`$90$`, R`$93$`, R`$97$`, R`$83$`], 2, R`The normal $(1,b)$ must point along $(1,1)$.`, R`$b=1$. The area is $\frac{c^2}{2|b|}=48$, so $c^2=96$ and $b^2+c^2=97$.`),
-    M(1, "JEE Main 2019 PYQ", R`Suppose the points $(h,k)$, $(1,2)$ and $(-3,4)$ lie on the line $L_1$. If a line $L_2$ through $(h,k)$ and $(4,3)$ is perpendicular to $L_1$, then $\frac kh$ equals:`, [R`$3$`, R`$-\frac17$`, R`$\frac13$`, R`$0$`], 2, R`The slope of $L_1$ is $-\frac12$.`, R`$(h,k)=(3,1)$, so $\frac kh=\frac13$.`),
-    M(1, "JEE Main 2019 PYQ", R`If the lines $x+(a-1)y=1$ and $2x+a^2y=1$ are perpendicular, then the distance of their point of intersection from the origin is:`, [R`$\frac25$`, R`$\frac{2}{\sqrt5}$`, R`$\frac{\sqrt2}{5}$`, R`$\sqrt{\frac25}$`], 3, R`Perpendicularity gives $a=-1$.`, R`For $a=-1$ the lines are $x-2y=1$ and $2x+y=1$, meeting at $\left(\frac35,-\frac15\right)$. The distance is $\sqrt{\frac25}$.`),
-    M(2, "JEE Main 2021 PYQ", R`If $\alpha,\beta$ are natural numbers such that $100^\alpha-199\beta=(100)(100)+(99)(101)+(98)(102)+\cdots+(1)(199)$, then the slope of the line through $(\alpha,\beta)$ and the origin is:`, [R`$540$`, R`$550$`, R`$530$`, R`$510$`], 1, R`Each term is $10000-j^2$, so sum the squares.`, R`The sum is $671650$. $\alpha=3$ gives $\beta=1650$, so the slope is $550$.`),
-    M(3, "JEE Adv 2011 PYQ", R`A straight line $L$ through the point $(3,-2)$ is inclined at an angle $60^\circ$ to the line $\sqrt3x+y=1$. If $L$ also intersects the $x$-axis, then the equation of $L$ is:`, [R`$y+\sqrt3x+2-3\sqrt3=0$`, R`$y-\sqrt3x+2+3\sqrt3=0$`, R`$\sqrt3y-x+3+2\sqrt3=0$`, R`$\sqrt3y+x-3+2\sqrt3=0$`], 1, R`The line $\sqrt3x+y=1$ has slope $-\sqrt3$. The slope of $L$ must be $\sqrt3$ or $0$.`, R`Slope $0$ does not meet the $x$-axis, so $L$ has slope $\sqrt3$: $y-\sqrt3x+2+3\sqrt3=0$.`),
-    N(3, "JEE Adv 2008 PYQ", R`Find $k$ for which the lines $x+3y-5=0$ and $3x-ky-1=0$ are parallel.`, -9, R`Compare slopes.`, R`Slope of the first line is $-\frac13$ and of the second is $\frac3k$. So $\frac3k=-\frac13$, giving $k=-9$.`),
-    N(3, "JEE Adv 2008 PYQ", R`Find $k$ for which the lines $3x-ky-1=0$ and $5x+2y-12=0$ are parallel.`, -1.2, R`Compare slopes.`, R`$\frac3k=-\frac52$ gives $k=-\frac65$.`),
-    N(2, "Module practice", R`Find the number of lines through $(2,3)$ whose perpendicular distance from $(-1,6)$ is $6$.`, 0, R`Compare the distance with the distance between the two points.`, R`Any line through $(2,3)$ is at distance at most $\sqrt{18}<6$ from $(-1,6)$. So no such line exists.`),
-    N(3, "Module practice", R`The graph of $x^4=x^2y^2$ is a union of $n$ different lines. Find $n$.`, 3, R`Factor $x^2(x^2-y^2)=0$.`, R`The lines are $x=0$, $y=x$ and $y=-x$, so $n=3$.`),
-    N(2, "Module practice", R`The curve $y=bx^2-2$ meets the $x$-axis and the $y$-axis at three points that form an equilateral triangle. Find $2b$.`, 3, R`Equate the base and side lengths.`, R`The points are $\left(\pm\sqrt{2/b},0\right)$ and $(0,-2)$. Equal lengths give $\frac8b=\frac2b+4$, so $b=\frac32$ and $2b=3$.`),
-    M(3, "JEE Main 2025 PYQ", R`Let $x(x+2)(12-k)=2$ have equal roots. Then the distance of the point $\left(k,\frac k2\right)$ from the line $3x+4y+5=0$ is:`, [R`$15$`, R`$5\sqrt3$`, R`$15\sqrt5$`, R`$12$`], 0, R`Equal roots fix $k$.`, R`The discriminant gives $(12-k)(14-k)=0$, and $k=12$ is not valid, so $k=14$. The point is $(14,7)$, with distance $\frac{|42+28+5|}{5}=15$.`)
-  ]
-},
-{
-  id: 3, unit: 2, title: "Distance of a point from a line and angles",
-  sub: "Perpendicular distance, angle between lines, bisectors and inscribed figures",
-  theory: [
-R`<h2>Distance of a point from a line</h2>
-<p>The perpendicular distance from $(x_1,y_1)$ to $ax+by+c=0$ is:</p>
-$$d=\frac{|ax_1+by_1+c|}{\sqrt{a^2+b^2}}$$
-<p>For two parallel lines $ax+by+c_1=0$ and $ax+by+c_2=0$, the distance between them is:</p>
-$$d=\frac{|c_1-c_2|}{\sqrt{a^2+b^2}}$$
-<div class="box trap"><span class="box-l">Common mistake</span><p>Both lines must have the same $a$ and $b$ before you use the parallel-line formula. Make the coefficients match first.</p></div>`,
-R`<h2>Angle between two lines</h2>
-<p>If the slopes are $m_1$ and $m_2$, the acute angle $\theta$ between the lines satisfies:</p>
-$$\tan\theta=\left|\frac{m_1-m_2}{1+m_1m_2}\right|$$
-<p>If $m_1m_2=-1$, the lines are perpendicular and $\theta=90^\circ$.</p>
-<h2>Angle bisectors</h2>
-<p>The bisectors of the angles between $L_1=0$ and $L_2=0$ are given by:</p>
-$$\frac{a_1x+b_1y+c_1}{\sqrt{a_1^2+b_1^2}}=\pm\frac{a_2x+b_2y+c_2}{\sqrt{a_2^2+b_2^2}}$$
-<div class="box thm"><span class="box-l">Key idea</span><p class="box-t">To find the bisector of the angle containing a point, check the signs of the two expressions at that point</p></div>`
-  ],
-  qs: [
-    M(2, "JEE Main 2024 PYQ", R`Let $A(a,b)$, $B(3,4)$ and $C(-6,-8)$ respectively denote the centroid, circumcentre and orthocentre of a triangle. Then the distance of $P(2a+3,7b+5)$ from the line $2x+3y-4=0$, measured parallel to $x-2y-1=0$, is:`, [R`$\frac{15\sqrt5}{7}$`, R`$\frac{17\sqrt5}{6}$`, R`$\frac{17\sqrt5}{7}$`, R`$\frac{\sqrt5}{17}$`], 2, R`Use $G=\frac{H+2O}{3}$.`, R`$G=(0,0)$, so $P=(3,5)$. Moving from $P$ along $(2,1)$ to the line $2x+3y=4$ takes $t=-\frac{17}{7}$, so the distance is $\frac{17\sqrt5}{7}$.`),
-    M(2, "JEE Main 2021 PYQ", R`The equation of one of the straight lines passing through $(1,3)$ and making an angle $\tan^{-1}\sqrt2$ with the line $y+1=3\sqrt2x$ is:`, [R`$4\sqrt2x+5y-(15+4\sqrt2)=0$`, R`$5\sqrt2x+4y-(15+4\sqrt2)=0$`, R`$4\sqrt2x+5y-4\sqrt2=0$`, R`$4\sqrt2x-5y-(5+4\sqrt2)=0$`], 0, R`Use the angle formula between two lines.`, R`The new slope is $-\frac{4\sqrt2}{5}$ or $\frac{2\sqrt2}{7}$. The first option passes through $(1,3)$ with slope $-\frac{4\sqrt2}{5}$.`),
-    M(2, "JEE Main 2021 PYQ", R`Let the equation of the pair of lines $y=px$ and $y=qx$ be $(y-px)(y-qx)=0$. Then the equation of the pair of angle bisectors of $x^2-4xy-5y^2=0$ is:`, [R`$x^2-3xy+y^2=0$`, R`$x^2+3xy-y^2=0$`, R`$x^2-3xy-y^2=0$`, R`$x^2+4xy-y^2=0$`], 1, R`Use $\frac{x^2-y^2}{a-b}=\frac{xy}{h}$ for $ax^2+2hxy+by^2=0$.`, R`With $a=1$, $b=-5$, $h=-2$: $\frac{x^2-y^2}{6}=\frac{xy}{-2}$, so $x^2+3xy-y^2=0$.`),
-    M(2, "JEE Main 2023 PYQ", R`The equation of the angle bisectors of the lines represented by $2x^2+xy-3y^2=0$ is:`, [R`$3x^2+5xy+2y^2=0$`, R`$x^2-y^2+10xy=0$`, R`$3x^2+xy-2y^2=0$`, R`$x^2-y^2-10xy=0$`], 3, R`Factor first: $2x^2+xy-3y^2=(2x+3y)(x-y)$.`, R`The bisectors satisfy $\frac{(2x+3y)^2}{13}=\frac{(x-y)^2}{2}$, which simplifies to $x^2-y^2-10xy=0$.`),
-    M(2, "JEE Main 2019 PYQ", R`A rectangle is inscribed in a circle with a diameter lying along $3y=x+7$. If two adjacent vertices of the rectangle are $(-8,5)$ and $(6,5)$, then the area of the rectangle is:`, [R`$72$`, R`$84$`, R`$98$`, R`$56$`], 1, R`The centre lies on the diameter and on the perpendicular bisector of the side.`, R`The centre is $(-1,2)$ and the radius squared is $58$. The sides are $14$ and $6$, so the area is $84$.`),
-    M(1, "JEE Main 2019 PYQ", R`Lines are drawn parallel to $4x-3y+2=0$ at distance $\frac35$ from the origin. Which of the following points lies on one of these lines?`, [R`$\left(-\frac14,\frac23\right)$`, R`$\left(\frac14,\frac13\right)$`, R`$\left(-\frac14,-\frac23\right)$`, R`$\left(\frac14,-\frac13\right)$`], 0, R`The lines are $4x-3y=\pm3$.`, R`$4\left(-\frac14\right)-3\cdot\frac23=-3$, so $\left(-\frac14,\frac23\right)$ lies on $4x-3y+3=0$.`),
-    M(1, "JEE Main 2019 PYQ", R`The line $3x+4y-24=0$ meets the $x$-axis at $A$ and the $y$-axis at $B$. The incentre of triangle $OAB$, where $O$ is the origin, is:`, [R`$(3,4)$`, R`$(2,2)$`, R`$(4,3)$`, R`$(4,4)$`], 1, R`Use the inradius formula for a right triangle.`, R`$A=(8,0)$ and $B=(0,6)$, so $r=\frac{8+6-10}{2}=2$. The incentre is $(2,2)$.`),
-    N(3, "JEE Adv 2014 PYQ", R`For a point $P$, let $d_1(P)$ and $d_2(P)$ be its distances from the lines $x-y=0$ and $x+y=0$. Find the area of the region of points $P$ in the first quadrant with $2\le d_1(P)+d_2(P)\le4$.`, 6, R`In the first quadrant, $d_1+d_2=\sqrt2\max(x,y)$.`, R`The region is $\sqrt2\le\max(x,y)\le2\sqrt2$. That is a square of side $2\sqrt2$ minus a square of side $\sqrt2$, with area $8-2=6$.`),
-    M(3, "Module Ex 3(A) · JEE Adv level", R`The vertices of triangle $ABC$ are $A(-1,-7)$, $B(5,1)$ and $C(1,4)$. The equation of the bisector of angle $ABC$ is:`, [R`$y+2x-11=0$`, R`$x-7y+2=0$`, R`$y-2x+9=0$`, R`$y+7x-36=0$`], 1, R`Add unit vectors along $BA$ and $BC$.`, R`The sum of the unit vectors points along $(7,1)$. Through $B(5,1)$ the bisector is $x-7y+2=0$.`),
-    M(2, "Module Ex 3(A) · JEE Adv level", R`For $P(-1,0)$, $Q(0,0)$ and $R(3,3\sqrt3)$, the equation of the bisector of the angle $PQR$ is:`, [R`$\frac{\sqrt3}{2}x+y=0$`, R`$x+\sqrt3y=0$`, R`$\sqrt3x+y=0$`, R`$x+\frac{\sqrt3}{2}y=0$`], 2, R`The angle $PQR$ is between directions $180^\circ$ and $60^\circ$.`, R`The bisector has direction $120^\circ$, so its slope is $-\sqrt3$, giving $\sqrt3x+y=0$.`),
-    N(3, "JEE Main 2022 PYQ", R`Let $A\left(\frac3{\sqrt a},\sqrt a\right)$, $a>0$. Let $B$ be the image of $A$ in the $y$-axis and $C$ the image of $B$ in the $x$-axis. If $D(3\cos\theta,a\sin\theta)$ lies in the fourth quadrant and the maximum area of $\triangle ACD$ is $12$, find $a$.`, 8, R`The area equals $|n\cdot D|$, where $n$ is normal to $AC$.`, R`The area is $3\sqrt a\,|\cos\theta-\sin\theta|$, whose maximum in the fourth quadrant is $3\sqrt{2a}$. Setting $3\sqrt{2a}=12$ gives $a=8$.`),
-    N(2, "JEE Main 2022 PYQ", R`A rectangle has one side with end points $(1,2)$ and $(3,6)$ and is inscribed in a circle whose diameter lies on $2x-y+4=0$. Find the area of the rectangle.`, 16, R`The centre lies on the diameter and on the perpendicular bisector of the side.`, R`The centre is $\left(\frac25,\frac{24}5\right)$. The half-diagonal squared is $8.2$, so the diagonal squared is $32.8$. With one side squared $20$, the other is $12.8$, and the area is $\sqrt{20\cdot12.8}=16$.`),
-    N(2, "Module practice", R`Find the area of the rhombus enclosed by the lines $x\pm2y\pm2=0$.`, 4, R`Find its vertices.`, R`The vertices are $(\pm2,0)$ and $(0,\pm1)$. The diagonals are $4$ and $2$, so the area is $4$.`),
-    N(3, "Module practice", R`The point $P(a^2,a)$ lies in the acute-angle region between the lines $2y=x$ and $4y=x$. Given $a\in(p,q)$ with $p,q\in\mathbb N$, find $p+q+1$.`, 7, R`Write the two boundary conditions in $a$.`, R`$\frac{a^2}{4}<a<\frac{a^2}{2}$ gives $2<a<4$, so $p=2$, $q=4$ and $p+q+1=7$.`)
-  ]
-},
-{
-  id: 4, unit: 3, title: "Families of lines and concurrency",
-  sub: "Intersection of lines, concurrency, parallel lines and families through a point",
-  theory: [
-R`<h2>Intersection of two lines</h2>
-<p>Solve the two equations simultaneously. Eliminate one variable and substitute back.</p>
-<h2>The family of lines</h2>
-<p>Every line through the intersection of $L_1=0$ and $L_2=0$ can be written as:</p>
-$$L_1+\lambda L_2=0$$
-<div class="box thm"><span class="box-l">Key idea</span><p class="box-t">Choose $\lambda$ to satisfy one extra condition</p><p>A point, a slope, or a parallel condition usually fixes $\lambda$.</p></div>`,
-R`<h2>Concurrency</h2>
-<p>Three lines $a_ix+b_iy+c_i=0$ are concurrent (meet at one point) exactly when:</p>
-$$\begin{vmatrix}a_1&b_1&c_1\\a_2&b_2&c_2\\a_3&b_3&c_3\end{vmatrix}=0$$
-<div class="box tip"><span class="box-l">Exam tip</span><p>For a quick check, find the intersection of two lines and substitute it into the third.</p></div>`,
-R`<h2>Parallel to an axis</h2>
-<p>A line $Ax+By+C=0$ is parallel to the $x$-axis when $A=0$, and parallel to the $y$-axis when $B=0$.</p>`
-  ],
-  qs: [
-    M(2, "Module Ex 3(A) · JEE Adv level", R`Let $m$ be a positive integer and the lines $13x+11y=700$ and $y=mx-1$ intersect at a point with integer coordinates. Then $m$ equals:`, [R`$4$`, R`$5$`, R`$6$`, R`$7$`], 2, R`Substitute $y=mx-1$ and solve for $x$.`, R`$x=\frac{711}{13+11m}$, and $711=3^2\cdot79$. So $13+11m=79$, giving $m=6$, $x=9$, $y=53$.`),
-    N(3, "JEE Adv 2008 PYQ", R`Find $k$ for which the lines $x+3y-5=0$, $3x-ky-1=0$ and $5x+2y-12=0$ are concurrent.`, 5, R`Find the intersection of the first and third lines.`, R`The first and third lines meet at $(2,1)$. Substituting into $3x-ky-1=0$ gives $6-k-1=0$, so $k=5$.`),
-    M(3, "JEE Adv 2016 PYQ (adapted)", R`Consider the system $-3x+2y=\lambda$ and $3x-2y=\mu$, where $\lambda+\mu=0$. How many solutions does the system have?`, [R`Infinitely many`, R`None`, R`Exactly one`, R`Exactly two`], 0, R`Add the two equations.`, R`Adding gives $0=\lambda+\mu=0$, which is always true. The two equations describe the same line, so there are infinitely many solutions.`),
-    M(3, "Module Ex 3(A) · JEE Adv level", R`The lines $a(2x+y+4)+b(x-2y-3)=0$ and $x+\alpha y+\beta=0$ are concurrent, where $\alpha^2+\beta^2=2$. Then:`, [R`$\alpha=1,\ \beta=-1$`, R`$\alpha=1,\ \beta=\pm1$`, R`$\alpha=-1,\ \beta=\pm1$`, R`$\alpha=-1,\ \beta=-1$`], 3, R`The family passes through the intersection of its two lines.`, R`The common point is $(-1,-2)$, so $\beta=1+2\alpha$. Then $\alpha^2+(1+2\alpha)^2=2$ gives $(\alpha,\beta)=(-1,-1)$ or $\left(\frac15,\frac75\right)$. Only the first is listed.`),
-    M(2, "JEE Main 2021 PYQ", R`Two sides of a parallelogram lie on $4x+5y=0$ and $7x+2y=0$. If one diagonal is $11x+7y=9$, then the other diagonal passes through:`, [R`$(2,1)$`, R`$(2,2)$`, R`$(1,3)$`, R`$(1,2)$`], 1, R`The vertex is the origin. Find the other two vertices on the given diagonal.`, R`The other two vertices are $\left(\frac53,-\frac43\right)$ and $\left(-\frac23,\frac73\right)$. Their midpoint is $\left(\frac12,\frac12\right)$, so the other diagonal is $y=x$, which passes through $(2,2)$.`),
-    M(2, "JEE Main PYQ (Module Ex 2(A))", R`Let $C$ be the centroid of the triangle with vertices $(3,-1)$, $(1,3)$ and $(2,4)$. Let $P$ be the intersection of the lines $x+3y-1=0$ and $3x-y+1=0$. The line through $C$ and $P$ also passes through the point:`, [R`$(7,6)$`, R`$(-9,-7)$`, R`$(9,7)$`, R`$(-9,-6)$`], 3, R`Find $C$ and $P$, then test each point.`, R`$C=(2,2)$ and $P=\left(-\frac15,\frac25\right)$. The line has slope $\frac8{11}$ and passes through $(-9,-6)$.`),
-    M(2, "JEE Main 2024 PYQ", R`Let $A$ be the intersection of $3x+2y=14$ and $5x-y=6$, and $B$ the intersection of $4x+3y=8$ and $6x+y=5$. The distance of $P(5,-2)$ from the line $AB$ is:`, [R`$\frac{13}{2}$`, R`$8$`, R`$\frac52$`, R`$6$`], 3, R`Find $A=(2,4)$ and $B=\left(\frac12,2\right)$.`, R`Line $AB$ is $4x-3y+4=0$. The distance from $(5,-2)$ is $\frac{30}{5}=6$.`),
-    N(3, "Module practice", R`If $5a+4b+20c=t$, the line $ax+by+c-1=0$ passes through a fixed point for all such $a,b,c$. Find $t$.`, 20, R`A line of this form passes through a fixed point $(x,y)$ exactly when $(a,b,c)\mapsto ax+by+c$ is constant on the plane $5a+4b+20c=t$.`, R`The fixed point is $\left(\frac14,\frac15\right)$. Then $ax+by+c=\frac{5a+4b+20c}{20}=\frac{t}{20}=1$, so $t=20$.`),
-    N(3, "Module practice", R`If $(\alpha^3,\alpha^2+\alpha)$, $(\beta^3,\beta^2+\beta)$ and $(\gamma^3,\gamma^2+\gamma)$ are collinear, find $(\alpha+\beta+\gamma)+(\alpha\beta+\beta\gamma+\gamma\alpha)$.`, 0, R`Collinear points satisfy one cubic equation in $t$.`, R`The line $Ax+By+C=0$ gives $At^3+Bt^2+Bt+C=0$ with roots $\alpha,\beta,\gamma$. Then $\alpha+\beta+\gamma=-\frac BA$ and $\alpha\beta+\beta\gamma+\gamma\alpha=\frac BA$, so the sum is $0$.`)
-  ]
-},
-{
-  id: 5, unit: 4, title: "Position of a point and reflection",
-  sub: "Images in a line, reflections, regions and the orthocentre",
-  theory: [
-R`<h2>Position relative to a line</h2>
-<p>Substitute the point into $ax+by+c$. If two points give values with the same sign, they lie on the same side of the line. Opposite signs mean the line separates them.</p>
-<div class="box trap"><span class="box-l">Common mistake</span><p>A zero value means the point is on the line, not on either side.</p></div>
-<h2>Image of a point in a line</h2>
-<p>The image $(x',y')$ of $(x_1,y_1)$ in $ax+by+c=0$ satisfies:</p>
-$$\frac{x'-x_1}{a}=\frac{y'-y_1}{b}=-2\,\frac{ax_1+by_1+c}{a^2+b^2}$$
-<div class="box thm"><span class="box-l">Key idea</span><p class="box-t">The midpoint of a point and its image lies on the mirror line</p></div>`,
-R`<h2>Foot of the perpendicular</h2>
-<p>The foot of the perpendicular from $(x_1,y_1)$ is the image divided by two, or equivalently:</p>
-$$\text{Foot}=(x_1,y_1)-\frac{ax_1+by_1+c}{a^2+b^2}(a,b)$$
-<h2>Orthocentre of a triangle</h2>
-<p>The orthocentre is where two altitudes meet. If one side is horizontal or vertical, its altitude is vertical or horizontal, which often simplifies the calculation.</p>
-<div class="box tip"><span class="box-l">Exam tip</span><p>For a right triangle, the orthocentre is the vertex at the right angle.</p></div>`
-  ],
-  qs: [
-    M(2, "Module Ex 3(A) · JEE Adv level", R`Let $L$ be the line $ax+by=c$. Let $M$ be the reflection of $L$ in the $y$-axis and $N$ the reflection of $L$ in the $x$-axis. Which of the following must be true about $M$ and $N$?`, [R`The $x$-intercepts of $M$ and $N$ are equal`, R`The $y$-intercepts of $M$ and $N$ are equal`, R`The slopes of $M$ and $N$ are equal`, R`The slopes of $M$ and $N$ are reciprocals`], 2, R`Reflect the equation and compare slopes.`, R`$M:\ -ax+by=c$ and $N:\ ax-by=c$ both have slope $\frac ab$.`),
-    M(2, "Module Ex 3(A) · JEE Adv level", R`A piece of cheese is at $(12,10)$. A mouse at $(4,-2)$ runs up the line $y=-5x+18$. At the point $(a,b)$ the mouse starts getting farther from the cheese rather than closer. Find $a+b$.`, [R`$6$`, R`$10$`, R`$18$`, R`$14$`], 1, R`The closest point on a line is the foot of the perpendicular from the cheese.`, R`The foot of the perpendicular from $(12,10)$ to $5x+y-18=0$ is $(2,8)$, so $a+b=10$.`),
-    M(3, "Module Ex 3(A) · JEE Adv level", R`The equation of the image of the pair of lines $y=|x-1|$ in the $y$-axis is:`, [R`$x^2-y^2-2x+1=0$`, R`$x^2-y^2-4x+4=0$`, R`$4x^2-4x-y^2+1=0$`, R`$x^2-y^2+2x+1=0$`], 3, R`Replace $x$ by $-x$ in $y=|x-1|$.`, R`The image is $y=|x+1|$, so $y^2=(x+1)^2$, which gives $x^2-y^2+2x+1=0$.`),
-    N(3, "JEE Main 2022 PYQ", R`A ray of light through $P(2,3)$ reflects on the $x$-axis at $A$ and then passes through $Q(5,4)$. Let $R$ divide $AQ$ internally in the ratio $2:1$, and let $M$ be the foot of the perpendicular from $R$ to the bisector of $\angle PAQ$, with $M=(\alpha,\beta)$. Find $7\alpha+3\beta$.`, 31, R`The bisector of $\angle PAQ$ is the normal at $A$.`, R`$A=\left(\frac{23}7,0\right)$, the bisector is $x=\frac{23}7$, $R=\left(\frac{31}7,\frac83\right)$, so $M=\left(\frac{23}7,\frac83\right)$ and $7\alpha+3\beta=31$.`),
-    M(1, "Module Ex 3(A) · JEE Adv level", R`If $C$ is the reflection of $A(2,4)$ in the $x$-axis and $B$ is the reflection of $C$ in the $y$-axis, then $|AB|$ is:`, [R`$20$`, R`$4\sqrt5$`, R`$2\sqrt5$`, R`$4$`], 1, R`Find $C$ and $B$ first.`, R`$C=(2,-4)$ and $B=(-2,-4)$, so $|AB|=\sqrt{16+64}=4\sqrt5$.`),
-    M(3, "Module Ex 3(A) · JEE Adv level", R`The complete set of real values of $a$ for which $P(a,\sin a)$ lies inside the triangle formed by $x-2y+2=0$, $x+y=0$ and $x-y-\pi=0$ is:`, [R`$\left(0,\frac\pi6\right)\cup\left(\frac\pi3,\frac\pi2\right)$`, R`$\left(\frac\pi2,\pi\right)$`, R`$(0,\pi)$`, R`$\left(\frac\pi3,\frac\pi2\right)$`], 2, R`Write the three conditions from the three sides.`, R`The conditions are $a-2\sin a+2>0$, $a+\sin a>0$ and $a-\sin a<\pi$. These give $a\in(0,\pi)$.`),
-    M(2, "JEE Main 2024 PYQ", R`The region $R$ is the interior between the lines $3x-y+1=0$ and $x+2y-5=0$ containing the origin. The set of all values of $a$ for which $(a^2,a+1)$ lies in $R$ is:`, [R`$(-3,-1)\cup\left(-\frac13,1\right)$`, R`$(-3,0)\cup\left(\frac13,1\right)$`, R`$(-3,0)\cup\left(\frac23,1\right)$`, R`$(-3,-1)\cup\left(\frac13,1\right)$`], 1, R`Check the signs of the two expressions at the origin.`, R`We need $3a^2-a>0$ and $a^2+2a-3<0$. Their intersection is $(-3,0)\cup\left(\frac13,1\right)$.`),
-    N(2, "JEE Main 2021 PYQ", R`A man starts from $P(-3,4)$, touches the $x$-axis at $R$, and then reaches $Q(0,2)$ in the minimum time. Find $50(PR^2+RQ^2)$.`, 1250, R`Reflect $Q$ in the $x$-axis.`, R`$R=(-1,0)$, $PR^2=20$ and $RQ^2=5$, so $50\cdot25=1250$.`),
-    N(3, "Module practice", R`The orthocentre of the triangle formed by $x+y-1=0$, $2x+y-1=0$ and $y=0$ is $(h,k)$. Find $\frac{1}{k^2}$.`, 4, R`The base lies on the $x$-axis.`, R`The vertices are $(0,1)$, $(1,0)$ and $\left(\frac12,0\right)$. The altitudes meet at $\left(0,-\frac12\right)$, so $\frac1{k^2}=4$.`),
-    N(3, "Module practice", R`For an integer $a$, the point $(-2,a)$ lies in the interior of the triangle formed by $y=x$, $y=-x$ and $2x+3y=6$. Find $a$.`, 3, R`Write the three inequalities that describe the interior.`, R`The interior needs $a>2$ and $3a<10$, so $a=3$.`)
-  ]
-},
-{
-  id: 6, unit: 5, title: "Locus and JEE problems",
-  sub: "Locus of moving points, minimum distance, ellipses and parabolas",
-  theory: [
-R`<h2>Locus</h2>
-<p>A locus is the set of all points satisfying a condition. Let $P(h,k)$ be a general point, write the condition in terms of $h$ and $k$, then replace $h$ and $k$ with $x$ and $y$.</p>
-<div class="box thm"><span class="box-l">Key idea</span><p class="box-t">Equal distance from a point and a line gives a parabola</p><p>A point equidistant from a fixed point and a fixed line traces a parabola.</p></div>
-<h2>Equal intercepts</h2>
-<p>A line through a point with equal intercepts on the axes either passes through the origin, or has the form $x+y=a$.</p>
-<div class="box trap"><span class="box-l">Common mistake</span><p>Forgetting the line through the origin. That case always has equal intercepts, both zero.</p></div>
-<h2>Minimum distance and area</h2>
-<p>When a quantity depends on a moving line, express it as a function of one variable, then find its extreme value. For a point on a line, the minimum distance from the origin is the perpendicular distance.</p>
-<div class="box tip"><span class="box-l">Exam tip</span><p>Many JEE problems reduce to one variable with a quadratic whose vertex gives the answer.</p></div>`
-  ],
-  qs: [
-    M(2, "JEE Main 2019 PYQ", R`Let $O(0,0)$ and $A(0,1)$ be fixed points. The locus of a point $P$ such that the perimeter of $\triangle AOP$ is $4$ is:`, [R`$8x^2-9y^2+9y=18$`, R`$9x^2+8y^2-8y=16$`, R`$8x^2+9y^2-9y=18$`, R`$9x^2-8y^2+8y=16$`], 1, R`The sum of distances from $P$ to $O$ and to $A$ is constant.`, R`$PO+PA=3$ is an ellipse with centre $\left(0,\frac12\right)$, giving $9x^2+8y^2-8y=16$.`),
-    M(3, "JEE Main 2024 PYQ", R`If $x^2-y^2+2hxy+2gx+2fy+c=0$ is the locus of a point equidistant from $x+2y+7=0$ and $2x-y+8=0$, then $g+c+h-f$ equals:`, [R`$14$`, R`$6$`, R`$8$`, R`$29$`], 0, R`Write the two bisectors and multiply them.`, R`The locus is $(-x+3y-1)(3x+y+15)=0$. This gives $h=-\frac43$, $g=3$, $f=-\frac{22}3$ and $c=5$, so $g+c+h-f=14$.`),
-    N(3, "JEE Adv 2021 PYQ (paragraph)", R`Let $L_1:\sqrt2x+y-1=0$ and $L_2:\sqrt2x-y+1=0$. For fixed $\lambda$, $C$ is the locus of $P$ with $d(P,L_1)\cdot d(P,L_2)=\lambda^2$. The line $y=2x+1$ meets $C$ at $R$ and $S$ with $RS=\sqrt{270}$. Find $\lambda^2$.`, 9, R`Use $|2x^2-(y-1)^2|=3\lambda^2$ and substitute $y=2x+1$.`, R`Substituting gives $x^2=\frac{3\lambda^2}{2}$, so $RS^2=30\lambda^2=270$ and $\lambda^2=9$.`),
-    N(3, "JEE Adv 2021 PYQ (paragraph)", R`Using the same setup with $\lambda^2=9$, the perpendicular bisector of $RS$ meets $C$ at $R'$ and $S'$. Find the square of the distance between $R'$ and $S'$.`, 77.1429, R`The perpendicular bisector of $RS$ is $x+2y-2=0$.`, R`Substituting into $C$ gives $\frac74x^2=27$, so $x^2=\frac{108}{7}$. Then $(R'S')^2=\frac{540}{7}\approx77.14$.`),
-    M(2, "Module Ex 3(A) · JEE Adv level", R`If $P=(1,4)$, $Q=(4,5)$ and $R=(m,m)$, the value of $m$ for which $PR+RQ$ is minimum is:`, [R`$4$`, R`$3$`, R`$\frac{17}8$`, R`$\frac72$`], 0, R`Reflect one point in the line $y=x$.`, R`Reflect $Q$ to $(5,4)$. The line $y=4$ meets $y=x$ at $(4,4)$, so $m=4$.`),
-    M(2, "JEE Main 2021 PYQ", R`Let $A(0,6)$ be fixed and $B(2t,0)$ be moving. $M$ is the midpoint of $AB$, and the perpendicular bisector of $AB$ meets the $y$-axis at $C$. The locus of the midpoint $P$ of $MC$ is:`, [R`$2x^2+3y-9=0$`, R`$3x^2+2y-6=0$`, R`$2x^2-3y+9=0$`, R`$3x^2-2y-6=0$`], 0, R`Find $C$ in terms of $t$.`, R`$C=\left(0,3-\frac{t^2}3\right)$ and $P=\left(\frac t2,3-\frac{t^2}6\right)$. Eliminating $t$ gives $2x^2+3y-9=0$.`),
-    M(3, "JEE Main 2022 PYQ", R`The distance between two points $A$ and $A'$ which lie on $y=2$, such that both segments $AB$ and $A'B$ subtend an angle $\frac\pi4$ at the origin, where $B=(2,3)$, is equal to:`, [R`$10$`, R`$\frac{48}5$`, R`$\frac{52}5$`, R`$3$`], 2, R`Find the two points on $y=2$ whose direction from the origin differs from $OB$ by $\frac\pi4$.`, R`The two points are $\left(-\frac25,2\right)$ and $(10,2)$. Their distance is $\frac{52}{5}$.`),
-    M(3, "Module Ex 3(A) · JEE Adv level", R`If the vertices of triangle $ABC$ are $A(5,7)$, $B(2+5\cos\theta,3+5\sin\theta)$ and $C(2+5\sin\theta,3-5\cos\theta)$, then the locus of the orthocentre is:`, [R`$x^2+y^2-10x-14y+49=0$`, R`$x^2+y^2-10x+14y-25=0$`, R`$x^2+y^2-10x-14y+24=0$`, R`$x^2+y^2-10x-14y+25=0$`], 2, R`Use $H=A+B+C-2O$, where $O=(2,3)$ is the circumcentre.`, R`With $u=5\cos\theta+5\sin\theta$ and $v=5\sin\theta-5\cos\theta$, we get $u^2+v^2=50$ with $u=x-5$ and $v=y-7$. So $x^2+y^2-10x-14y+24=0$.`),
-    M(2, "JEE Main 2023 PYQ", R`If the point $\left(\alpha,\frac{7\sqrt3}{3}\right)$ lies on the curve traced by the midpoints of the segments of $x\cos\theta+y\sin\theta=7$ between the axes, where $\theta\in\left(0,\frac\pi2\right)$, then $\alpha$ is:`, [R`$7$`, R`$-7$`, R`$-7\sqrt3$`, R`$7\sqrt3$`], 0, R`The midpoint is $\left(\frac{7}{2\cos\theta},\frac{7}{2\sin\theta}\right)$.`, R`$\sin\theta=\frac{\sqrt3}{2}$ gives $\theta=\frac\pi3$ and $\cos\theta=\frac12$, so $\alpha=7$.`),
-    M(3, "Module practice (PYQ-style)", R`Find the locus of the image of $(-1,1)$ in the line $(5x-2y-7)+\lambda(2x-3y+6)=0$, where $\lambda\in\mathbb R$.`, [R`$x^2+y^2+6x+8y=0$`, R`$x^2+y^2+6x+8y+25=0$`, R`$x^2+y^2-6x-8y-25=0$`, R`$x^2+y^2-6x-8y=0$`], 3, R`All these lines pass through a fixed point.`, R`The fixed point is $(3,4)$, and the images lie on the circle centred at $(3,4)$ with radius $5$. That circle is $x^2+y^2-6x-8y=0$.`),
-    N(3, "Module practice", R`Let $A=(-1,0)$, $B=(3,0)$, and let $PQ$ be any line through $(4,1)$. Let $(\lambda_1,\lambda_2)$ be the range of slopes of $PQ$ for which two points on $PQ$ see $AB$ at a right angle. Find $5(\lambda_1+\lambda_2)$.`, 6, R`The points lie on the circle with diameter $AB$.`, R`The line meets the circle $(x-1)^2+y^2=4$ in two points when $5m^2-6m-3<0$. The sum of the roots is $\frac65$, so $5(\lambda_1+\lambda_2)=6$.`)
-  ]
+/* ---------- seeded generator (same questions every load) ---------- */
+function mulberry32(a){return function(){a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296;};}
+function makeRng(seed){const r=mulberry32(seed);return{ri:(a,b)=>a+Math.floor(r()*(b-a+1)),pick:arr=>arr[Math.floor(r()*arr.length)],nz:(a,b)=>{let v=0;while(v===0)v=a+Math.floor(r()*(b-a+1));return v;}};}
+const GEN = "Generated practice";
+
+const TEMPLATES = {
+1: [
+ (g)=>{const t=g.pick([[3,4,5],[5,12,13],[6,8,10],[8,15,17]]);const x1=g.ri(-5,5),y1=g.ri(-5,5);const x2=x1+t[0],y2=y1+t[1];
+   return N(1,GEN,`Find the distance between $A(${x1},${y1})$ and $B(${x2},${y2})$.`,t[2],`Use $\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}$.`,`$$\\sqrt{${t[0]}^2+${t[1]}^2}=${t[2]}$$`);},
+ (g)=>{const x1=g.ri(-6,6),k=g.ri(-4,4);const x2=x1+2*k;
+   return N(1,GEN,`Find the $x$-coordinate of the midpoint of $A(${x1},0)$ and $B(${x2},8)$.`,x1+k,`Add the $x$-coordinates and divide by $2$.`,`$$\\frac{${x1}+${x2}}{2}=${x1+k}$$`);},
+ (g)=>{const x1=g.ri(-5,5),k=g.nz(-4,4);const x2=x1+3*k;
+   return N(2,GEN,`$P$ divides $A(${x1},0)$ and $B(${x2},0)$ internally in the ratio $AP:PB=1:2$. Find the $x$-coordinate of $P$.`,x1+k,`Use $P=\\frac{m x_2+n x_1}{m+n}$ with $m=1$ and $n=2$.`,`$$x=\\frac{1\\cdot${x2}+2\\cdot${x1}}{3}=${x1+k}$$`);},
+ (g)=>{const a=2*g.ri(1,5),b=g.ri(1,8);
+   return N(1,GEN,`Find the area of the triangle with vertices $(0,0)$, $(${a},0)$ and $(0,${b})$.`,a*b/2,`Half base times height.`,`$$\\frac12\\cdot${a}\\cdot${b}=${a*b/2}$$`);},
+ (g)=>{const x1=g.ri(-6,6),x2=g.ri(-6,6),k=g.ri(-3,3);const x3=3*k-x1-x2;
+   return N(2,GEN,`The triangle has vertices $A(${x1},1)$, $B(${x2},4)$ and $C(${x3},7)$. Find the $x$-coordinate of its centroid.`,k,`Average the three $x$-coordinates.`,`$$\\frac{${x1}+${x2}+${x3}}{3}=${k}$$`);},
+ (g)=>{const t=g.pick([[3,4,5],[5,12,13],[8,15,17]]);
+   return N(1,GEN,`Find the distance of the origin from $(${t[0]},${t[1]})$.`,t[2],`Use $\\sqrt{x^2+y^2}$.`,`$$\\sqrt{${t[0]}^2+${t[1]}^2}=${t[2]}$$`);}
+],
+2: [
+ (g)=>{const x1=g.ri(-5,5),y1=g.ri(-5,5),d=g.pick([1,2,3,-1,-2]),m=g.ri(-4,4);
+   return N(1,GEN,`Find the slope of the line through $(${x1},${y1})$ and $(${x1+d},${y1+m*d})$.`,m,`Slope $=\\frac{y_2-y_1}{x_2-x_1}$.`,`$$\\frac{${m*d}}{${d}}=${m}$$`);},
+ (g)=>{const x1=g.ri(-5,5),y1=g.ri(-5,5),m=g.ri(-4,4);const c=y1-m*x1;
+   return N(2,GEN,`A line has slope $${m}$ and passes through $(${x1},${y1})$. Find its $y$-intercept.`,c,`Use $y=mx+c$.`,`$$c=${y1}-(${m})(${x1})=${c}$$`);},
+ (g)=>{const a=g.nz(-4,4),b=g.nz(-4,4),t=g.ri(-3,3);const c=a*b*t;
+   return N(2,GEN,`Find the $x$-intercept of $${a}x+${b}y=${c}$.`,b*t,`Put $y=0$.`,`$$x=\\frac{${c}}{${a}}=${b*t}$$`);},
+ (g)=>{const a=g.nz(-4,4),b=g.nz(-4,4),t=g.ri(-3,3);const c=a*b*t;
+   return N(2,GEN,`Find the $y$-intercept of $${a}x+${b}y=${c}$.`,a*t,`Put $x=0$.`,`$$y=\\frac{${c}}{${b}}=${a*t}$$`);},
+ (g)=>{const m=g.ri(-4,4),c=g.ri(-6,6),x0=g.ri(-3,3);
+   return N(2,GEN,`Find the value of $y$ on the line $y=${m}x${c>=0?'+':''}${c}$ when $x=${x0}$.`,m*x0+c,`Substitute $x=${x0}$.`,`$$y=${m}(${x0})${c>=0?'+':''}${c}=${m*x0+c}$$`);},
+ (g)=>{const x1=g.ri(-5,5),y1=g.ri(-5,5),m=g.pick([1,-1]);const c=y1-m*x1;
+   return N(2,GEN,`The line through $(${x1},${y1})$ has slope $${m}$. Find its $y$-intercept.`,c,`Use $c=y_1-mx_1$.`,`$$c=${y1}-(${m})(${x1})=${c}$$`);}
+],
+3: [
+ (g)=>{const x0=g.ri(-5,5),y0=g.ri(-5,5),k=g.ri(1,9);const c=5*k-3*x0-4*y0;
+   return N(2,GEN,`Find the distance from $(${x0},${y0})$ to the line $3x+4y${c>=0?'+':''}${c}=0$.`,k,`Use $d=\\frac{|ax_1+by_1+c|}{\\sqrt{a^2+b^2}}$.`,`$$d=\\frac{|3(${x0})+4(${y0})${c>=0?'+':''}${c}|}{5}=\\frac{|${5*k}|}{5}=${k}$$`);},
+ (g)=>{const c2=g.ri(-10,10),k=g.ri(1,5);const c1=c2+5*k;
+   return N(2,GEN,`Find the distance between the parallel lines $3x+4y=${c1}$ and $3x+4y=${c2}$.`,k,`Use $d=\\frac{|c_1-c_2|}{\\sqrt{a^2+b^2}}$.`,`$$d=\\frac{|${c1}-(${c2})|}{5}=${k}$$`);},
+ (g)=>{const k=g.ri(1,6);
+   return N(2,GEN,`Find the distance from the origin to $5x-12y+${13*k}=0$.`,k,`Use $\\frac{|c|}{\\sqrt{a^2+b^2}}$.`,`$$d=\\frac{${13*k}}{13}=${k}$$`);},
+ (g)=>{const x0=g.ri(-6,6),h=g.ri(-6,6);
+   return N(1,GEN,`Find the perpendicular distance from $(${x0},3)$ to the line $x=${h}$.`,Math.abs(x0-h),`The line is vertical.`,`$$d=|${x0}-(${h})|=${Math.abs(x0-h)}$$`);},
+ (g)=>{const p=g.pick([[1,-1,90],[1,0,45],[0,-1,45]]);const name=p[0]===1&&p[1]===-1?'$y=x$ and $y=-x$':(p[1]===0?'$y=x$ and $y=0$':'$y=0$ and $y=-x$');
+   return N(2,GEN,`Find the acute angle, in degrees, between ${name}.`,p[2]===90?90:45,`Use $\\tan\\theta=\\left|\\frac{m_1-m_2}{1+m_1m_2}\\right|$, or the product test.`,`$$\\text{Angle}=${p[2]}^\\circ$$`);}
+],
+4: [
+ (g)=>{let a,b,d,e,det;do{a=g.nz(-3,3);b=g.nz(-3,3);d=g.nz(-3,3);e=g.nz(-3,3);det=a*e-b*d;}while(det===0);const X=g.ri(-4,4),Y=g.ri(-4,4);
+   return N(2,GEN,`Find the $x$-coordinate of the intersection of $${a}x${b>=0?'+':''}${b}y=${a*X+b*Y}$ and $${d}x${e>=0?'+':''}${e}y=${d*X+e*Y}$.`,X,`Solve the two equations simultaneously.`,`The solution is $(${X},${Y})$, so the $x$-coordinate is $${X}$.`);},
+ (g)=>{let a,b,d,e,det;do{a=g.nz(-3,3);b=g.nz(-3,3);d=g.nz(-3,3);e=g.nz(-3,3);det=a*e-b*d;}while(det===0);const X=g.ri(-4,4),Y=g.ri(-4,4);
+   return N(2,GEN,`Find the $y$-coordinate of the intersection of $${a}x${b>=0?'+':''}${b}y=${a*X+b*Y}$ and $${d}x${e>=0?'+':''}${e}y=${d*X+e*Y}$.`,Y,`Solve the two equations simultaneously.`,`The solution is $(${X},${Y})$, so the $y$-coordinate is $${Y}$.`);},
+ (g)=>{let a,b,d,e,det;do{a=g.nz(-3,3);b=g.nz(-3,3);d=g.nz(-3,3);e=g.nz(-3,3);det=a*e-b*d;}while(det===0);const X=g.ri(-4,4),Y=g.ri(-4,4);const p=g.nz(-3,3),q=g.nz(-3,3);const k=p*X+q*Y;
+   return N(3,GEN,`Find $k$ so that $${p}x${q>=0?'+':''}${q}y=k$ passes through the intersection of $${a}x${b>=0?'+':''}${b}y=${a*X+b*Y}$ and $${d}x${e>=0?'+':''}${e}y=${d*X+e*Y}$.`,k,`Find the intersection point, then substitute it.`,`The intersection is $(${X},${Y})$, so $k=${p}(${X})+${q}(${Y})=${k}$.`);},
+ (g)=>{const q=g.nz(-5,5),pp=g.nz(-4,4);const k=q*pp;
+   return N(2,GEN,`Find $k$ so that $x${q>=0?'+':''}${q}y=2$ and $${pp}x+ky=5$ are parallel.`,k,`Compare $\\frac{1}{q}$ with $\\frac{${pp}}{k}$.`,`$$\\frac1{${q}}=\\frac{${pp}}{k}\\Rightarrow k=${k}$$`);},
+ (g)=>{const c2=g.nz(-5,5),t=g.ri(-4,4);const c1=-t*c2;const a=g.nz(-3,3),b=g.nz(-3,3),d=g.nz(-3,3),e=g.nz(-3,3);
+   return N(3,GEN,`The family $(${a}x+${b}y-(${c1}))+\\lambda(${d}x+${e}y-(${c2}))=0$ passes through the origin. Find $\\lambda$.`,t,`Substitute $x=y=0$.`,`$$-(${c1})-\\lambda(${c2})=0\\Rightarrow \\lambda=${t}$$`);},
+ (g)=>{const a=g.nz(-3,3),b=g.nz(-3,3),c=g.ri(-6,6);
+   return N(2,GEN,`Find the value of $y$ where the line $${a}x+${b}y=${c}$ meets the line $x=0$.`,c/b,`Put $x=0$.`,`$$y=\\frac{${c}}{${b}}=${c/b}$$`);}
+],
+5: [
+ (g)=>{const x0=g.ri(-6,6),y0=g.ri(-6,6);
+   return N(1,GEN,`Find the $y$-coordinate of the image of $(${x0},${y0})$ in the $x$-axis.`,-y0,`The $x$-axis changes the sign of $y$.`,`$$(${x0},${y0})\\mapsto(${x0},${-y0})$$`);},
+ (g)=>{const x0=g.ri(-6,6),y0=g.ri(-6,6);
+   return N(1,GEN,`Find the $x$-coordinate of the image of $(${x0},${y0})$ in the line $y=x$.`,y0,`Reflection in $y=x$ swaps the coordinates.`,`$$(${x0},${y0})\\mapsto(${y0},${x0})$$`);},
+ (g)=>{const x0=g.ri(-6,6),y0=g.ri(-6,6),h=g.ri(-4,4);
+   return N(2,GEN,`Find the $x$-coordinate of the image of $(${x0},${y0})$ in the line $x=${h}$.`,2*h-x0,`The midpoint of a point and its image lies on the mirror.`,`$$\\frac{x'+${x0}}{2}=${h}\\Rightarrow x'=${2*h-x0}$$`);},
+ (g)=>{const x0=g.ri(-6,6),y0=g.ri(-6,6);
+   return N(2,GEN,`Find the $x$-coordinate of the image of $(${x0},${y0})$ in the line $y=-x$.`,-y0,`Reflection in $y=-x$ sends $(x,y)\\mapsto(-y,-x)$.`,`$$(${x0},${y0})\\mapsto(${-y0},${-x0})$$`);},
+ (g)=>{const t=g.pick([[3,4,5],[5,12,13],[8,15,17],[6,8,10]]);const k=g.nz(-3,3);const c=(t[0]*t[0]+t[1]*t[1])*k;
+   return N(3,GEN,`Find the $x$-coordinate of the foot of the perpendicular from the origin to $${t[0]}x+${t[1]}y=${c}$.`,t[0]*k,`Foot $=\\frac{c}{a^2+b^2}(a,b)$.`,`$$x=\\frac{${c}}{${t[0]*t[0]+t[1]*t[1]}}\\cdot${t[0]}=${t[0]*k}$$`);},
+ (g)=>{const x0=g.ri(-5,5),y0=g.ri(-5,5),c=g.ri(-8,8);const v=x0+2*y0-c;
+   return N(2,GEN,`Find the value of $x+2y-(${c})$ at the point $(${x0},${y0})$.`,v,`Substitute the point.`,`$$${x0}+2(${y0})-(${c})=${v}$$`);}
+],
+6: [
+ (g)=>{const k=g.ri(1,6);
+   return N(3,GEN,`Find the minimum value of $x^2+y^2$ for points on the line $3x+4y=${5*k}$.`,k*k,`The minimum is the square of the distance from the origin.`,`$$d=\\frac{${5*k}}{5}=${k}\\Rightarrow d^2=${k*k}$$`);},
+ (g)=>{const c=2*g.ri(-6,6);
+   return N(2,GEN,`$A$ is the origin and $B$ moves on $x+y=${c}$. Find $K$ if the midpoint of $AB$ lies on $x+y=K$.`,c/2,`The midpoint is half the coordinates of $B$.`,`$$K=\\frac{${c}}{2}=${c/2}$$`);},
+ (g)=>{const a=2*g.ri(1,6),b=2*g.ri(1,6);
+   return N(2,GEN,`Find the area of the triangle formed by $\\frac{x}{${a}}+\\frac{y}{${b}}=1$ with the axes.`,a*b/2,`Area $=\\frac12|\\text{intercept}_x|\\cdot|\\text{intercept}_y|$.`,`$$\\frac12\\cdot${a}\\cdot${b}=${a*b/2}$$`);},
+ (g)=>{const x0=g.ri(-6,6),h=g.ri(-6,6);
+   return N(2,GEN,`The point $P(${x0},2)$ is reflected in the line $x=${h}$ to $P'$. Find $PP'$.`,2*Math.abs(x0-h),`$PP'=2\\times$ distance from the line.`,`$$PP'=2|${x0}-(${h})|=${2*Math.abs(x0-h)}$$`);},
+ (g)=>{const x0=g.ri(1,6),y0=g.ri(1,6);
+   return M(2,GEN,`The number of lines through $(${x0},${y0})$ with equal intercepts on the two axes is:`,[R`$1$`,R`$2$`,R`$3$`,R`$4$`],1,`One line passes through the origin, the other has the form $x+y=a$.`,`Two lines: one through the origin and one with $x+y=${x0+y0}$.`);},
+ (g)=>{const c=2*g.ri(1,6);const h=c/2;
+   return N(3,GEN,`The line $3x+4y=${c}$ meets the axes. Find $\\frac{\\text{sum of intercepts}}{\\text{number}}$ hmm: give the $x$-intercept.`,c/3,`Put $y=0$.`,`$$x=\\frac{${c}}{3}=${c/3}$$`);}
+]
+};
+
+function buildPractice(id, n) {
+  const g = makeRng(900 + id);
+  const T = TEMPLATES[id], out = [];
+  let k = 0;
+  while (out.length < n) { out.push(T[k % T.length](g)); k++; }
+  return out;
 }
+
+/* ---------- module questions (PYQs from your photos) ---------- */
+const POOL = {
+1: [
+ N(2,"JEE Main 2020 PYQ",R`Let $A(1,0)$, $B(6,2)$, $C\left(\frac32,6\right)$ be the vertices of $\triangle ABC$. $P$ inside makes triangles $APC,APB,BPC$ equal in area. Find $PQ$ where $Q=\left(-\frac76,-\frac13\right)$.`,5,R`Equal areas force $P$ to be the centroid.`,R`$P=\left(\frac{17}{6},\frac83\right)$, so $PQ=\sqrt{4^2+3^2}=5$.`),
+ M(3,"JEE Main 2025 PYQ",R`A triangle $PQR$ has $P(5,4)$, $Q(-2,4)$, $R(a,b)$ with area $35$. Its orthocentre is $O\left(2,\frac{14}{5}\right)$ and centroid $C(c,d)$. Find $c+2d$.`,[R`$\frac83$`,R`$\frac72$`,R`$2$`,R`$3$`],3,R`$PQ$ is horizontal, so the altitude from $R$ is vertical.`,R`$|PQ|=7$ gives $|b-4|=10$. The altitude from $R$ is $x=2$, so $a=2$. $PO\perp QR$ gives $b=-6$. Centroid $\left(\frac53,\frac23\right)$, so $c+2d=3$.`),
+ M(2,"JEE Main 2026 PYQ",R`Rhombus with diagonal $A(1,2)$, $C(-3,-6)$; sides $AD$ and $BC$ parallel to $7x-y=14$. Find $|\alpha+\beta+\gamma+\delta|$ for $B(\alpha,\beta)$, $D(\gamma,\delta)$.`,[R`$9$`,R`$3$`,R`$6$`,R`$1$`],2,R`Diagonals bisect each other at right angles.`,R`$B=\left(-\frac73,-\frac43\right)$, $D=\left(\frac13,-\frac83\right)$. Sum $=-6$, so the answer is $6$.`),
+ N(2,"JEE Main 2021 PYQ",R`Lines $x-y+1=0$, $x-2y+3=0$, $2x-5y+11=0$ are the mid-points of the sides of $\triangle ABC$. Find its area.`,6,R`Pairwise intersections give the midpoints.`,R`Midpoints $(1,2),(2,3),(7,5)$ have area $\frac32$, so $\Delta ABC=4\cdot\frac32=6$.`),
+ N(3,"JEE Main 2021 PYQ",R`$A(-2,3)$, $B(1,9)$, $C(3,8)$. A line through the circumcentre bisects $BC$ and meets the $y$-axis at $\left(0,\frac\alpha2\right)$. Find $\alpha$.`,9,R`Find the circumcentre, then the midpoint of $BC$.`,R`Circumcentre $\left(\frac12,\frac{11}2\right)$, midpoint of $BC$ $\left(2,\frac{17}2\right)$. The line is $y=2x+\frac92$, so $\alpha=9$.`),
+ N(3,"JEE Main 2023 PYQ",R`Circumcentre $C(\alpha,\beta)$ of the triangle formed by $4x+3y=69$, $4y-3x=17$, $x+7y=61$. Find $(\alpha-\beta)^2+\alpha+\beta$.`,17,R`Find the three vertices first.`,R`Vertices $(9,11),(12,7),(5,8)$. Circumcentre $\left(\frac{17}2,\frac{15}2\right)$, so $1+16=17$.`),
+ N(3,"JEE Main 2023 PYQ",R`Triangle formed by the axes and $3x+4y=60$. $P(a,b)$ strictly inside, $a$ an integer, $b$ a multiple of $a$. How many such points?`,31,R`Write $b=ka$ and count integers $a$ with $a(4k+3)<60$.`,R`$k=1..6$ give $8,5,3,3,2,2$; $k=7..14$ give $1$ each. Total $31$.`),
+ M(2,"Module Ex 3(A) PYQ",R`Let $P\equiv\left(\frac1{x_p},p\right)$, $Q\equiv\left(\frac1{x_q},q\right)$, $R\equiv\left(\frac1{x_r},r\right)$ where $x_k$ is the $k$th term of a H.P. Then:`,[R`Area is $\frac{p^2q^2r^2}{2}\sqrt{(p-q)^2+(q-r)^2+(r-p)^2}$`,R`$\Delta PQR$ is right-angled`,R`$P,Q,R$ are collinear`,R`None of these`],2,R`Reciprocals of a H.P. form an A.P.`,R`$\frac1{x_k}=A+(k-1)D$, so $x=A-D+Dy$: the points are collinear.`),
+ M(2,"JEE Main 2020 PYQ",R`Points $A(a,0)$, $B(b,2b+1)$, $C(0,b)$, $b\ne0,1$, with area of $\triangle ABC$ equal to $1$. The sum of all possible $a$ is:`,[R`$\frac{-2b^2}{b+1}$`,R`$\frac{2b}{b+1}$`,R`$\frac{2b^2}{b+1}$`,R`$\frac{-2b}{b+1}$`],0,R`Use the determinant form of the area.`,R`$a(b+1)+b^2=\pm2$. The two values of $a$ sum to $\frac{-2b^2}{b+1}$.`),
+ M(2,"JEE Main 2022 PYQ",R`Isosceles $\triangle ABC$: $A(6,1)$, base $BC$ on $2x+y=4$, $B$ on $x+3y=7$. If $(\alpha,\beta)$ is the centroid, find $15(\alpha+\beta)$.`,[R`$39$`,R`$41$`,R`$51$`,R`$63$`],2,R`The altitude from $A$ passes through the midpoint of $BC$.`,R`$B=(1,2)$, $C=\left(\frac{19}5,-\frac{18}5\right)$, centroid $\left(\frac{18}5,-\frac15\right)$, so $15\cdot\frac{17}5=51$.`),
+ M(2,"JEE Main 2022 PYQ",R`Two sides lie on $x-2y+1=0$ and $2x-y-1=0$; orthocentre $\left(\frac73,\frac73\right)$. Find the distance of the origin from the centroid.`,[R`$\sqrt2$`,R`$2$`,R`$2\sqrt2$`,R`$4$`],2,R`The two sides meet at $A(1,1)$.`,R`$B=(3,2)$, $C=(2,3)$, centroid $(2,2)$, distance $2\sqrt2$.`),
+ M(3,"JEE Main 2022 PYQ",R`$A(\alpha,-2)$, $B(\alpha,6)$, $C\left(\frac\alpha4,-2\right)$; circumcentre $\left(5,\frac\alpha4\right)$. Which statement is NOT correct?`,[R`Area $24$`,R`Perimeter $25$`,R`Circumradius $5$`,R`Inradius $2$`],1,R`A right angle at $A$ puts the circumcentre at the hypotenuse midpoint.`,R`$\alpha=8$, sides $8,6,10$: perimeter is $24$, so the perimeter claim is false.`),
+ M(3,"Module Ex 3(A) PYQ",R`If $\begin{vmatrix}2a&x_1&y_1\\2b&x_2&y_2\\2c&x_3&y_3\end{vmatrix}=\frac{abc}2\ne0$, the area of the triangle with vertices $\left(\frac{x_1}a,\frac{y_1}a\right),\left(\frac{x_2}b,\frac{y_2}b\right),\left(\frac{x_3}c,\frac{y_3}c\right)$ is:`,[R`$\frac{abc}{4}$`,R`$\frac{abc}{8}$`,R`$\frac14$`,R`$\frac18$`],3,R`Factor out $\frac1a,\frac1b,\frac1c$ and move the column $2a,2b,2c$ to the end.`,R`The determinant with last column $a,b,c$ equals $\frac{abc}4$, so the area is $\frac12\cdot\frac{1}{abc}\cdot\frac{abc}4=\frac18$.`),
+ M(2,"Module Ex 3(A) PYQ",R`Orthocentre of $\triangle ABC$ is $H$, with $A(0,0)$, $B(15,0)$, $C(6,18)$. If the orthocentre of $\triangle BHC$ is $(p,q)$, then $p^2+q^2+2p+2q+1=$`,[R`$1$`,R`$3$`,R`$4$`,R`$5$`],0,R`The orthocentre of $BHC$ is $A$.`,R`$(p,q)=(0,0)$, so the value is $1$.`),
+ N(2,"Module practice",R`$P(x,y)$ is a lattice point if $x,y\in\mathbb N$. If the number of lattice points inside the triangle formed by $x+y=10$ and the axes is $m(m+5)$, find $m$.`,4,R`Count points with $x,y\ge1$, $x+y\le9$.`,R`$1+2+\cdots+8=36=m(m+5)$, so $m=4$.`),
+ N(2,"Module practice",R`Quadrilateral $ABCD$ with $A(1,1)$, $B(7,-3)$, $C(12,2)$, $D(7,21)$ has area $\Delta$. Find the sum of the digits of $\Delta$.`,6,R`Shoelace formula.`,R`Shoelace sum $264$, so $\Delta=132$ and $1+3+2=6$.`),
+ N(2,"Module practice",R`$ABCD$ is a square with adjacent vertices $A,B$ on the positive $x$- and $y$-axes. If $C=(4,7)$, find the area.`,25,R`$BC$ is $AB$ rotated by $90^\circ$.`,R`$B=(0,4)$, $A=(3,0)$, side $5$, area $25$.`)
+],
+2: [
+ M(2,"Module Ex 3(A) PYQ",R`If the sum of the slopes of $x^2-2cxy-7y^2=0$ is four times their product, then $c=$`,[R`$1$`,R`$-1$`,R`$2$`,R`$-2$`],2,R`Write $7m^2+2cm-1=0$ and use sum and product of roots.`,R`Sum $=-\frac{2c}7$, product $=-\frac17$. So $c=2$.`),
+ M(2,"Module Ex 3(A) PYQ",R`If one of the lines $6x^2-xy+4cy^2=0$ is $3x+4y=0$, then $c=$`,[R`$-3$`,R`$-1$`,R`$3$`,R`$1$`],0,R`Substitute $y=-\frac34x$.`,R`$6+\frac34+\frac94c=0$, so $c=-3$.`),
+ M(2,"JEE Main 2024 PYQ",R`The line $4x+5y=20$ in the first quadrant is trisected by lines $L_1,L_2$ through the origin. $\tan$ of the angle between them is:`,[R`$\frac85$`,R`$\frac{25}{41}$`,R`$\frac25$`,R`$\frac{30}{41}$`],3,R`Find the trisection points.`,R`Points $\left(\frac{10}3,\frac43\right)$ and $\left(\frac53,\frac83\right)$, slopes $\frac25,\frac85$. $\tan\theta=\frac{30}{41}$.`),
+ M(3,"JEE Main 2023 PYQ",R`A line cuts intercepts $a$, $b$ on the positive axes. The perpendicular from $O$ makes angle $\frac\pi6$ with the $y$-axis and $\text{Area}(OAB)=\frac{98\sqrt3}{3}$. Then $a^2-b^2=$`,[R`$\frac{392}3$`,R`$196$`,R`$\frac{196}3$`,R`$98$`],0,R`The normal direction gives $a=\sqrt3\,b$.`,R`$b^2=\frac{196}3$, $a^2=196$, so $a^2-b^2=\frac{392}3$.`),
+ M(3,"JEE Main 2025 PYQ",R`The line $x+by+c=0$ forms with the axes a triangle of area $48$. The perpendicular from the origin makes $45^\circ$ with the $x$-axis. Find $b^2+c^2$.`,[R`$90$`,R`$93$`,R`$97$`,R`$83$`],2,R`The normal $(1,b)$ must lie along $(1,1)$.`,R`$b=1$, $\frac{c^2}{2}=48$ so $c^2=96$, and $b^2+c^2=97$.`),
+ M(1,"JEE Main 2019 PYQ",R`Points $(h,k)$, $(1,2)$, $(-3,4)$ lie on $L_1$. A line $L_2$ through $(h,k)$ and $(4,3)$ is perpendicular to $L_1$. Then $\frac kh=$`,[R`$3$`,R`$-\frac17$`,R`$\frac13$`,R`$0$`],2,R`Slope of $L_1$ is $-\frac12$.`,R`$(h,k)=(3,1)$, so $\frac kh=\frac13$.`),
+ M(1,"JEE Main 2019 PYQ",R`If $x+(a-1)y=1$ and $2x+a^2y=1$ are perpendicular, the distance of their intersection from the origin is:`,[R`$\frac25$`,R`$\frac2{\sqrt5}$`,R`$\frac{\sqrt2}5$`,R`$\sqrt{\frac25}$`],3,R`Perpendicularity gives $a=-1$.`,R`For $a=-1$, the point is $\left(\frac35,-\frac15\right)$, distance $\sqrt{\frac25}$.`),
+ M(2,"JEE Main 2021 PYQ",R`$\alpha,\beta\in\mathbb N$ with $100^\alpha-199\beta=(100)(100)+(99)(101)+\cdots+(1)(199)$. Slope of the line through $(\alpha,\beta)$ and the origin:`,[R`$540$`,R`$550$`,R`$530$`,R`$510$`],1,R`Each term is $10000-j^2$.`,R`Sum $=671650$. $\alpha=3$, $\beta=1650$, slope $550$.`),
+ M(3,"JEE Adv 2011 PYQ",R`A line through $(3,-2)$ is inclined at $60^\circ$ to $\sqrt3x+y=1$ and meets the $x$-axis. Its equation is:`,[R`$y+\sqrt3x+2-3\sqrt3=0$`,R`$y-\sqrt3x+2+3\sqrt3=0$`,R`$\sqrt3y-x+3+2\sqrt3=0$`,R`$\sqrt3y+x-3+2\sqrt3=0$`],1,R`Slope of the given line is $-\sqrt3$; the new slope is $\sqrt3$ or $0$.`,R`Slope $0$ misses the $x$-axis, so slope $\sqrt3$: $y-\sqrt3x+2+3\sqrt3=0$.`),
+ N(3,"JEE Adv 2008 PYQ",R`Find $k$ so that $x+3y-5=0$ and $3x-ky-1=0$ are parallel.`,-9,R`Compare slopes.`,R`Slopes $-\frac13$ and $\frac3k$, so $k=-9$.`),
+ N(3,"JEE Adv 2008 PYQ",R`Find $k$ so that $3x-ky-1=0$ and $5x+2y-12=0$ are parallel.`,-1.2,R`Compare slopes.`,R`$\frac3k=-\frac52$, so $k=-\frac65$.`),
+ N(2,"Module practice",R`Find the number of lines through $(2,3)$ whose perpendicular distance from $(-1,6)$ is $6$.`,0,R`Compare with the distance between the two points.`,R`The distance is at most $\sqrt{18}<6$, so there are none.`),
+ N(3,"Module practice",R`The graph of $x^4=x^2y^2$ is a union of $n$ lines. Find $n$.`,3,R`Factor $x^2(x^2-y^2)=0$.`,R`Lines $x=0$, $y=x$, $y=-x$, so $n=3$.`),
+ N(2,"Module practice",R`$y=bx^2-2$ meets the axes at three points forming an equilateral triangle. Find $2b$.`,3,R`Equate base and side lengths.`,R`Points $\left(\pm\sqrt{2/b},0\right)$, $(0,-2)$. $\frac8b=\frac2b+4$ gives $b=\frac32$, so $2b=3$.`)
+],
+3: [
+ M(2,"JEE Main 2024 PYQ",R`$A(a,b)$, $B(3,4)$, $C(-6,-8)$ are the centroid, circumcentre, orthocentre of a triangle. The distance of $P(2a+3,7b+5)$ from $2x+3y-4=0$, measured parallel to $x-2y-1=0$, is:`,[R`$\frac{15\sqrt5}7$`,R`$\frac{17\sqrt5}6$`,R`$\frac{17\sqrt5}7$`,R`$\frac{\sqrt5}{17}$`],2,R`Use $G=\frac{H+2O}{3}$.`,R`$G=(0,0)$, $P=(3,5)$. Moving along $(2,1)$ to the line gives $t=-\frac{17}7$, so the distance is $\frac{17\sqrt5}7$.`),
+ M(2,"JEE Main 2021 PYQ",R`One straight line through $(1,3)$ making angle $\tan^{-1}\sqrt2$ with $y+1=3\sqrt2x$ is:`,[R`$4\sqrt2x+5y-(15+4\sqrt2)=0$`,R`$5\sqrt2x+4y-(15+4\sqrt2)=0$`,R`$4\sqrt2x+5y-4\sqrt2=0$`,R`$4\sqrt2x-5y-(5+4\sqrt2)=0$`],0,R`Use the angle formula between two lines.`,R`New slopes are $-\frac{4\sqrt2}5$ or $\frac{2\sqrt2}7$; the first option passes through $(1,3)$.`),
+ M(2,"JEE Main 2021 PYQ",R`Equation of the angle bisectors of $x^2-4xy-5y^2=0$:`,[R`$x^2-3xy+y^2=0$`,R`$x^2+3xy-y^2=0$`,R`$x^2-3xy-y^2=0$`,R`$x^2+4xy-y^2=0$`],1,R`Use $\frac{x^2-y^2}{a-b}=\frac{xy}{h}$.`,R`$a=1$, $b=-5$, $h=-2$: $\frac{x^2-y^2}{6}=\frac{xy}{-2}$, so $x^2+3xy-y^2=0$.`),
+ M(2,"JEE Main 2023 PYQ",R`Angle bisectors of $2x^2+xy-3y^2=0$:`,[R`$3x^2+5xy+2y^2=0$`,R`$x^2-y^2+10xy=0$`,R`$3x^2+xy-2y^2=0$`,R`$x^2-y^2-10xy=0$`],3,R`Factor: $(2x+3y)(x-y)$.`,R`$\frac{(2x+3y)^2}{13}=\frac{(x-y)^2}{2}$ simplifies to $x^2-y^2-10xy=0$.`),
+ M(2,"JEE Main 2019 PYQ",R`A rectangle is inscribed in a circle with diameter on $3y=x+7$. Two adjacent vertices are $(-8,5)$ and $(6,5)$. Area:`,[R`$72$`,R`$84$`,R`$98$`,R`$56$`],1,R`The centre lies on the diameter and on the perpendicular bisector of the side.`,R`Centre $(-1,2)$, radius$^2=58$. Sides $14$ and $6$, area $84$.`),
+ M(1,"JEE Main 2019 PYQ",R`Lines parallel to $4x-3y+2=0$ at distance $\frac35$ from the origin. Which point lies on one of them?`,[R`$\left(-\frac14,\frac23\right)$`,R`$\left(\frac14,\frac13\right)$`,R`$\left(-\frac14,-\frac23\right)$`,R`$\left(\frac14,-\frac13\right)$`],0,R`The lines are $4x-3y=\pm3$.`,R`$4\left(-\frac14\right)-3\cdot\frac23=-3$, so it lies on $4x-3y+3=0$.`),
+ M(1,"JEE Main 2019 PYQ",R`$3x+4y-24=0$ meets the axes at $A$ and $B$. Incentre of $\triangle OAB$ is:`,[R`$(3,4)$`,R`$(2,2)$`,R`$(4,3)$`,R`$(4,4)$`],1,R`Inradius of a right triangle is $\frac{a+b-c}2$.`,R`$A=(8,0)$, $B=(0,6)$, $r=\frac{8+6-10}2=2$. Incentre $(2,2)$.`),
+ N(3,"JEE Adv 2014 PYQ",R`$d_1(P)$, $d_2(P)$ are distances from $x-y=0$ and $x+y=0$. Area of the first-quadrant region with $2\le d_1+d_2\le4$?`,6,R`In the first quadrant $d_1+d_2=\sqrt2\max(x,y)$.`,R`Region $\sqrt2\le\max(x,y)\le2\sqrt2$: area $8-2=6$.`),
+ M(3,"Module Ex 3(A) PYQ",R`Vertices of $\triangle ABC$: $A(-1,-7)$, $B(5,1)$, $C(1,4)$. Bisector of angle $ABC$:`,[R`$y+2x-11=0$`,R`$x-7y+2=0$`,R`$y-2x+9=0$`,R`$y+7x-36=0$`],1,R`Add unit vectors along $BA$ and $BC$.`,R`Sum of unit vectors is along $(7,1)$. Through $B(5,1)$: $x-7y+2=0$.`),
+ M(2,"Module Ex 3(A) PYQ",R`For $P(-1,0)$, $Q(0,0)$, $R(3,3\sqrt3)$, the bisector of $\angle PQR$ is:`,[R`$\frac{\sqrt3}2x+y=0$`,R`$x+\sqrt3y=0$`,R`$\sqrt3x+y=0$`,R`$x+\frac{\sqrt3}2y=0$`],2,R`Directions $180^\circ$ and $60^\circ$.`,R`Bisector direction $120^\circ$, slope $-\sqrt3$: $\sqrt3x+y=0$.`),
+ N(3,"JEE Main 2022 PYQ",R`$A\left(\frac3{\sqrt a},\sqrt a\right)$, $B$ its image in the $y$-axis, $C$ the image of $B$ in the $x$-axis. $D(3\cos\theta,a\sin\theta)$ in the fourth quadrant has maximum area of $\triangle ACD$ equal to $12$. Find $a$.`,8,R`Area $=|n\cdot D|$ for the normal $n$ of $AC$.`,R`Area $=3\sqrt a|\cos\theta-\sin\theta|\le3\sqrt{2a}$. Setting $3\sqrt{2a}=12$ gives $a=8$.`),
+ N(2,"JEE Main 2022 PYQ",R`A rectangle has a side with endpoints $(1,2)$, $(3,6)$, inscribed in a circle whose diameter lies on $2x-y+4=0$. Its area is:`,16,R`The centre lies on the diameter and the perpendicular bisector of the side.`,R`Centre $\left(\frac25,\frac{24}5\right)$; half-diagonal$^2=8.2$, so with side$^2=20$ the other side$^2=12.8$, area $\sqrt{256}=16$.`),
+ N(2,"Module practice",R`Area of the rhombus enclosed by $x\pm2y\pm2=0$.`,4,R`Find the vertices.`,R`Vertices $(\pm2,0)$, $(0,\pm1)$; diagonals $4$ and $2$; area $4$.`),
+ N(3,"Module practice",R`$P(a^2,a)$ lies in the acute-angle region between $2y=x$ and $4y=x$, with $a\in(p,q)$, $p,q\in\mathbb N$. Find $p+q+1$.`,7,R`Write both boundary conditions.`,R`$\frac{a^2}4<a<\frac{a^2}2$ gives $2<a<4$, so $p+q+1=7$.`)
+],
+4: [
+ M(2,"Module Ex 3(A) PYQ",R`$m$ is a positive integer; lines $13x+11y=700$ and $y=mx-1$ meet at an integer point. $m=$`,[R`$4$`,R`$5$`,R`$6$`,R`$7$`],2,R`Substitute $y=mx-1$.`,R`$x=\frac{711}{13+11m}$ and $711=3^2\cdot79$, so $m=6$, $(9,53)$.`),
+ N(3,"JEE Adv 2008 PYQ",R`Find $k$ so that $x+3y-5=0$, $3x-ky-1=0$, $5x+2y-12=0$ are concurrent.`,5,R`Intersect the first and third lines.`,R`They meet at $(2,1)$; $6-k-1=0$, so $k=5$.`),
+ M(3,"JEE Adv 2016 PYQ (adapted)",R`$-3x+2y=\lambda$ and $3x-2y=\mu$ with $\lambda+\mu=0$. Number of solutions:`,[R`Infinitely many`,R`None`,R`Exactly one`,R`Exactly two`],0,R`Add the equations.`,R`Adding gives $0=\lambda+\mu$, which is always true: the two equations are one line.`),
+ M(3,"Module Ex 3(A) PYQ",R`The lines $a(2x+y+4)+b(x-2y-3)=0$ and $x+\alpha y+\beta=0$ are concurrent, with $\alpha^2+\beta^2=2$. Then:`,[R`$\alpha=1,\beta=-1$`,R`$\alpha=1,\beta=\pm1$`,R`$\alpha=-1,\beta=\pm1$`,R`$\alpha=-1,\beta=-1$`],3,R`The family passes through the intersection of its two lines.`,R`Common point $(-1,-2)$ gives $\beta=1+2\alpha$; then $(\alpha,\beta)=(-1,-1)$ or $\left(\frac15,\frac75\right)$. Only the first is listed.`),
+ M(2,"JEE Main 2021 PYQ",R`Two sides of a parallelogram lie on $4x+5y=0$ and $7x+2y=0$; one diagonal is $11x+7y=9$. The other diagonal passes through:`,[R`$(2,1)$`,R`$(2,2)$`,R`$(1,3)$`,R`$(1,2)$`],1,R`The vertex is the origin.`,R`Other vertices $\left(\frac53,-\frac43\right)$, $\left(-\frac23,\frac73\right)$; midpoint $\left(\frac12,\frac12\right)$, so $y=x$ passes through $(2,2)$.`),
+ M(2,"JEE Main PYQ (Module Ex 2(A))",R`$C$ is the centroid of $(3,-1),(1,3),(2,4)$; $P$ is the intersection of $x+3y-1=0$ and $3x-y+1=0$. The line through $C$ and $P$ passes through:`,[R`$(7,6)$`,R`$(-9,-7)$`,R`$(9,7)$`,R`$(-9,-6)$`],3,R`Find $C$ and $P$ first.`,R`$C=(2,2)$, $P=\left(-\frac15,\frac25\right)$, slope $\frac8{11}$; it passes $(-9,-6)$.`),
+ M(2,"JEE Main 2024 PYQ",R`$A=$ intersection of $3x+2y=14$, $5x-y=6$; $B=$ intersection of $4x+3y=8$, $6x+y=5$. Distance of $P(5,-2)$ from $AB$:`,[R`$\frac{13}2$`,R`$8$`,R`$\frac52$`,R`$6$`],3,R`$A=(2,4)$, $B=\left(\frac12,2\right)$.`,R`Line $AB$: $4x-3y+4=0$. Distance $\frac{30}5=6$.`),
+ N(3,"Module practice",R`If $5a+4b+20c=t$, the line $ax+by+c-1=0$ passes through a fixed point for all such $a,b,c$. Find $t$.`,20,R`The fixed point is where $ax+by+c$ is constant on the plane.`,R`Fixed point $\left(\frac14,\frac15\right)$, so $ax+by+c=\frac{t}{20}=1$, giving $t=20$.`),
+ N(3,"Module practice",R`If $(\alpha^3,\alpha^2+\alpha)$, $(\beta^3,\beta^2+\beta)$, $(\gamma^3,\gamma^2+\gamma)$ are collinear, find $(\alpha+\beta+\gamma)+(\alpha\beta+\beta\gamma+\gamma\alpha)$.`,0,R`Collinear points are roots of one cubic in $t$.`,R`$At^3+Bt^2+Bt+C=0$ has roots $\alpha,\beta,\gamma$; the sum $-\frac BA+\frac BA=0$.`)
+],
+5: [
+ M(2,"Module Ex 3(A) PYQ",R`$M$ is the reflection of $ax+by=c$ in the $y$-axis and $N$ in the $x$-axis. Which must be true?`,[R`$x$-intercepts equal`,R`$y$-intercepts equal`,R`Slopes equal`,R`Slopes reciprocal`],2,R`Reflect and compare slopes.`,R`$M:-ax+by=c$ and $N:ax-by=c$ both have slope $\frac ab$.`),
+ M(2,"Module Ex 3(A) PYQ",R`Cheese at $(12,10)$. Mouse at $(4,-2)$ runs up $y=-5x+18$; it starts moving away from the cheese at $(a,b)$. $a+b=$`,[R`$6$`,R`$10$`,R`$18$`,R`$14$`],1,R`The turning point is the foot of the perpendicular from the cheese.`,R`Foot from $(12,10)$ to $5x+y-18=0$ is $(2,8)$, so $a+b=10$.`),
+ M(3,"Module Ex 3(A) PYQ",R`Image of $y=|x-1|$ in the $y$-axis:`,[R`$x^2-y^2-2x+1=0$`,R`$x^2-y^2-4x+4=0$`,R`$4x^2-4x-y^2+1=0$`,R`$x^2-y^2+2x+1=0$`],3,R`Replace $x$ by $-x$.`,R`Image $y=|x+1|$, so $y^2=(x+1)^2$, giving $x^2-y^2+2x+1=0$.`),
+ N(3,"JEE Main 2022 PYQ",R`Ray through $P(2,3)$ reflects at $A$ on the $x$-axis and passes $Q(5,4)$. $R$ divides $AQ$ in $2:1$; $M$ is the foot from $R$ to the bisector of $\angle PAQ$, $M=(\alpha,\beta)$. Find $7\alpha+3\beta$.`,31,R`The bisector of $\angle PAQ$ is the normal at $A$.`,R`$A=\left(\frac{23}7,0\right)$, bisector $x=\frac{23}7$, $R=\left(\frac{31}7,\frac83\right)$, $M=\left(\frac{23}7,\frac83\right)$, so $31$.`),
+ M(1,"Module Ex 3(A) PYQ",R`$C$ is the reflection of $A(2,4)$ in the $x$-axis and $B$ the reflection of $C$ in the $y$-axis. $|AB|=$`,[R`$20$`,R`$4\sqrt5$`,R`$2\sqrt5$`,R`$4$`],1,R`Find $C$ and $B$.`,R`$C=(2,-4)$, $B=(-2,-4)$, $|AB|=4\sqrt5$.`),
+ M(3,"Module Ex 3(A) PYQ",R`Set of $a$ for which $P(a,\sin a)$ lies inside the triangle formed by $x-2y+2=0$, $x+y=0$, $x-y-\pi=0$:`,[R`$\left(0,\frac\pi6\right)\cup\left(\frac\pi3,\frac\pi2\right)$`,R`$\left(\frac\pi2,\pi\right)$`,R`$(0,\pi)$`,R`$\left(\frac\pi3,\frac\pi2\right)$`],2,R`Write the three side conditions.`,R`$a-2\sin a+2>0$, $a+\sin a>0$, $a-\sin a<\pi$ give $a\in(0,\pi)$.`),
+ M(2,"JEE Main 2024 PYQ",R`Interior region between $3x-y+1=0$ and $x+2y-5=0$ containing the origin. Values of $a$ with $(a^2,a+1)$ in the region:`,[R`$(-3,-1)\cup\left(-\frac13,1\right)$`,R`$(-3,0)\cup\left(\frac13,1\right)$`,R`$(-3,0)\cup\left(\frac23,1\right)$`,R`$(-3,-1)\cup\left(\frac13,1\right)$`],1,R`Check signs at the origin.`,R`Need $3a^2-a>0$ and $a^2+2a-3<0$; intersection $(-3,0)\cup\left(\frac13,1\right)$.`),
+ N(2,"JEE Main 2021 PYQ",R`A man goes from $P(-3,4)$ to the $x$-axis at $R$ and then to $Q(0,2)$ in minimum time. Find $50(PR^2+RQ^2)$.`,1250,R`Reflect $Q$ in the $x$-axis.`,R`$R=(-1,0)$, $PR^2=20$, $RQ^2=5$, so $50\cdot25=1250$.`),
+ N(3,"Module practice",R`Orthocentre of the triangle formed by $x+y-1=0$, $2x+y-1=0$, $y=0$ is $(h,k)$. Find $\frac1{k^2}$.`,4,R`The base lies on the $x$-axis.`,R`Vertices $(0,1)$, $(1,0)$, $\left(\frac12,0\right)$; orthocentre $\left(0,-\frac12\right)$; $\frac1{k^2}=4$.`),
+ N(3,"Module practice",R`For integer $a$, $(-2,a)$ lies inside the triangle formed by $y=x$, $y=-x$, $2x+3y=6$. Find $a$.`,3,R`Write the interior conditions.`,R`Need $a>2$ and $3a<10$, so $a=3$.`)
+],
+6: [
+ M(2,"JEE Main 2019 PYQ",R`$O(0,0)$, $A(0,1)$ fixed. Locus of $P$ with perimeter of $\triangle AOP$ equal to $4$:`,[R`$8x^2-9y^2+9y=18$`,R`$9x^2+8y^2-8y=16$`,R`$8x^2+9y^2-9y=18$`,R`$9x^2-8y^2+8y=16$`],1,R`$PO+PA$ is constant: an ellipse.`,R`$PO+PA=3$ gives an ellipse with centre $\left(0,\frac12\right)$ and $9x^2+8y^2-8y=16$.`),
+ M(3,"JEE Main 2024 PYQ",R`$x^2-y^2+2hxy+2gx+2fy+c=0$ is the locus of points equidistant from $x+2y+7=0$ and $2x-y+8=0$. Then $g+c+h-f=$`,[R`$14$`,R`$6$`,R`$8$`,R`$29$`],0,R`Multiply the two bisectors.`,R`Locus $(-x+3y-1)(3x+y+15)=0$, giving $h=-\frac43$, $g=3$, $f=-\frac{22}3$, $c=5$; sum $14$.`),
+ N(3,"JEE Adv 2021 PYQ (paragraph)",R`$L_1:\sqrt2x+y-1=0$, $L_2:\sqrt2x-y+1=0$; $C$: $d(P,L_1)d(P,L_2)=\lambda^2$. $y=2x+1$ meets $C$ at $R,S$ with $RS=\sqrt{270}$. Find $\lambda^2$.`,9,R`Use $|2x^2-(y-1)^2|=3\lambda^2$.`,R`Substituting gives $x^2=\frac{3\lambda^2}{2}$; $RS^2=30\lambda^2=270$, so $\lambda^2=9$.`),
+ N(3,"JEE Adv 2021 PYQ (paragraph)",R`With $\lambda^2=9$, the perpendicular bisector of $RS$ meets $C$ at $R',S'$. Find $(R'S')^2$.`,77.1429,R`The bisector of $RS$ is $x+2y-2=0$.`,R`$\frac74x^2=27$, $x^2=\frac{108}7$, so $(R'S')^2=\frac{540}7\approx77.14$.`),
+ M(2,"Module Ex 3(A) PYQ",R`$P(1,4)$, $Q(4,5)$, $R(m,m)$. Value of $m$ for which $PR+RQ$ is minimum:`,[R`$4$`,R`$3$`,R`$\frac{17}8$`,R`$\frac72$`],0,R`Reflect one point in $y=x$.`,R`Reflect $Q$ to $(5,4)$; the line $y=4$ meets $y=x$ at $(4,4)$.`),
+ M(2,"JEE Main 2021 PYQ",R`$A(0,6)$ fixed, $B(2t,0)$ moving, $M$ midpoint of $AB$, perpendicular bisector meets the $y$-axis at $C$. Locus of the midpoint $P$ of $MC$:`,[R`$2x^2+3y-9=0$`,R`$3x^2+2y-6=0$`,R`$2x^2-3y+9=0$`,R`$3x^2-2y-6=0$`],0,R`Find $C$ in terms of $t$.`,R`$C=\left(0,3-\frac{t^2}3\right)$, $P=\left(\frac t2,3-\frac{t^2}6\right)$; eliminating $t$ gives $2x^2+3y-9=0$.`),
+ M(3,"JEE Main 2022 PYQ",R`$A,A'$ on $y=2$ with $\angle AOB=\angle A'OB=\frac\pi4$, $B=(2,3)$. Distance $AA'=$`,[R`$10$`,R`$\frac{48}5$`,R`$\frac{52}5$`,R`$3$`],2,R`Find the two points on $y=2$ at angle $\frac\pi4$ from $OB$.`,R`The points are $\left(-\frac25,2\right)$ and $(10,2)$; distance $\frac{52}5$.`),
+ M(3,"Module Ex 3(A) PYQ",R`Vertices $A(5,7)$, $B(2+5\cos\theta,3+5\sin\theta)$, $C(2+5\sin\theta,3-5\cos\theta)$. Locus of the orthocentre:`,[R`$x^2+y^2-10x-14y+49=0$`,R`$x^2+y^2-10x+14y-25=0$`,R`$x^2+y^2-10x-14y+24=0$`,R`$x^2+y^2-10x-14y+25=0$`],2,R`Use $H=A+B+C-2O$ with $O=(2,3)$.`,R`$u=5\cos\theta+5\sin\theta$, $v=5\sin\theta-5\cos\theta$, $u^2+v^2=50$, $u=x-5$, $v=y-7$. So $x^2+y^2-10x-14y+24=0$.`),
+ M(2,"JEE Main 2023 PYQ",R`$\left(\alpha,\frac{7\sqrt3}3\right)$ lies on the locus of midpoints of segments of $x\cos\theta+y\sin\theta=7$ between the axes, $\theta\in\left(0,\frac\pi2\right)$. Then $\alpha=$`,[R`$7$`,R`$-7$`,R`$-7\sqrt3$`,R`$7\sqrt3$`],0,R`Midpoint $=\left(\frac{7}{2\cos\theta},\frac{7}{2\sin\theta}\right)$.`,R`$\sin\theta=\frac{\sqrt3}2$, $\cos\theta=\frac12$, so $\alpha=7$.`),
+ M(3,"Module practice (PYQ-style)",R`Locus of the image of $(-1,1)$ in the line $(5x-2y-7)+\lambda(2x-3y+6)=0$:`,[R`$x^2+y^2+6x+8y=0$`,R`$x^2+y^2+6x+8y+25=0$`,R`$x^2+y^2-6x-8y-25=0$`,R`$x^2+y^2-6x-8y=0$`],3,R`All these lines pass through a fixed point.`,R`Fixed point $(3,4)$; images lie on the circle centre $(3,4)$, radius $5$: $x^2+y^2-6x-8y=0$.`),
+ N(3,"Module practice",R`$A=(-1,0)$, $B=(3,0)$, $PQ$ any line through $(4,1)$. $(\lambda_1,\lambda_2)$ is the range of slopes for which two points on $PQ$ see $AB$ at a right angle. Find $5(\lambda_1+\lambda_2)$.`,6,R`Points lie on the circle with diameter $AB$.`,R`The line meets $(x-1)^2+y^2=4$ twice when $5m^2-6m-3<0$; sum of roots $\frac65$, so the answer is $6$.`)
+]
+};
+
+/* ---------- worked examples (step-by-step, from your module) ---------- */
+const WORKED = {
+1: [
+ {t:"Worked example 1 · JEE Main 2025 PYQ (orthocentre and centroid)", h:`
+  <p>Triangle $PQR$ has $P(5,4)$, $Q(-2,4)$, $R(a,b)$, area $35$, orthocentre $O\\left(2,\\frac{14}5\\right)$. Find $c+2d$ where $C(c,d)$ is the centroid.</p>
+  <div class="step"><b>Step 1.</b> $PQ$ is horizontal with length $|5-(-2)|=7$. Area $=\\frac12\\cdot7\\cdot|b-4|=35$, so $|b-4|=10$, giving $b=14$ or $b=-6$.</div>
+  <div class="step"><b>Step 2.</b> Since $PQ$ is horizontal, the altitude from $R$ is vertical: $x=a$. It passes through the orthocentre, so $a=2$.</div>
+  <div class="step"><b>Step 3.</b> The altitude from $P$ is perpendicular to $QR$. Vector $QR=(4,b-4)$ and $PO=(-3,-\\frac65)$. Perpendicularity: $-12-\\frac65(b-4)=0$, so $b-4=-10$ and $b=-6$.</div>
+  <div class="step"><b>Step 4.</b> Centroid $C=\\left(\\frac{5-2+2}3,\\frac{4+4-6}3\\right)=\\left(\\frac53,\\frac23\\right)$, so $c+2d=\\frac53+\\frac43=3$.</div>`},
+ {t:"Worked example 2 · JEE Main 2021 PYQ (circumcentre and a line through it)", h:`
+  <p>Triangle $A(-2,3)$, $B(1,9)$, $C(3,8)$. A line through the circumcentre bisects $BC$ and meets the $y$-axis at $\\left(0,\\frac\\alpha2\\right)$. Find $\\alpha$.</p>
+  <div class="step"><b>Step 1.</b> The circumcentre is equidistant from the vertices. Perpendicular bisector of $AB$ and of $AC$ meet at $O=\\left(\\frac12,\\frac{11}2\\right)$. Check: $OA^2=OB^2=OC^2=\\frac{25}{2}$.</div>
+  <div class="step"><b>Step 2.</b> Midpoint of $BC$ is $M=\\left(2,\\frac{17}2\\right)$.</div>
+  <div class="step"><b>Step 3.</b> The line through $O$ and $M$ has slope $\\frac{\\frac{17}2-\\frac{11}2}{2-\\frac12}=2$. So $y=2x+\\frac92$.</div>
+  <div class="step"><b>Step 4.</b> Put $x=0$: $y=\\frac92=\\frac\\alpha2$, so $\\alpha=9$.</div>`},
+ {t:"Worked example 3 · Section formula with a counting twist (JEE Main 2023)", h:`
+  <p>Count points strictly inside the triangle bounded by the axes and $3x+4y=60$ with $a\\in\\mathbb Z$ and $b$ a multiple of $a$.</p>
+  <div class="step"><b>Step 1.</b> Let $b=ka$ with $k\\ge1$. Strictly inside means $a\\ge1$, $b\\ge1$ and $3a+4b<60$.</div>
+  <div class="step"><b>Step 2.</b> Substitute: $a(3+4k)<60$. For each $k$ count integers $a\\ge1$.</div>
+  <div class="step"><b>Step 3.</b> $k=1$: $7a<60$ gives $a\\le8$ (8 values). $k=2$: $11a<60$ gives 5. $k=3,4$: 3 each. $k=5,6$: 2 each. $k=7,\\dots,14$: only $a=1$, which is 8 values.</div>
+  <div class="step"><b>Step 4.</b> Total $8+5+3+3+2+2+8=31$.</div>`}
+],
+2: [
+ {t:"Worked example 1 · JEE Main 2019 PYQ (perpendicular lines)", h:`
+  <p>Points $(h,k)$, $(1,2)$, $(-3,4)$ lie on $L_1$. A line through $(h,k)$ and $(4,3)$ is perpendicular to $L_1$. Find $\\frac kh$.</p>
+  <div class="step"><b>Step 1.</b> Slope of $L_1$ through $(1,2)$ and $(-3,4)$: $\\frac{4-2}{-3-1}=-\\frac12$.</div>
+  <div class="step"><b>Step 2.</b> $L_2$ is perpendicular, so its slope is $2$. Through $(4,3)$ and $(h,k)$: $\\frac{3-k}{4-h}=2$, giving $k=2h-5$.</div>
+  <div class="step"><b>Step 3.</b> $(h,k)$ is on $L_1$: $k-2=-\\frac12(h-1)$. Substitute: $2h-7=-\\frac12(h-1)$, so $h=3$, $k=1$.</div>
+  <div class="step"><b>Step 4.</b> $\\frac kh=\\frac13$.</div>`},
+ {t:"Worked example 2 · JEE Main 2023 PYQ (intercepts and area)", h:`
+  <p>A line has intercepts $a$, $b$ on the positive axes; the perpendicular from $O$ makes angle $\\frac\\pi6$ with the $y$-axis; the area of $\\triangle OAB$ is $\\frac{98\\sqrt3}3$. Find $a^2-b^2$.</p>
+  <div class="step"><b>Step 1.</b> The normal $\\left(\\frac1a,\\frac1b\\right)$ is at $60^\\circ$ to the $x$-axis, so $\\frac ab=\\sqrt3$, i.e. $a=\\sqrt3\\,b$.</div>
+  <div class="step"><b>Step 2.</b> Area $=\\frac{ab}2=\\frac{98\\sqrt3}3$, so $\\sqrt3\\,b^2=\\frac{196\\sqrt3}3$ and $b^2=\\frac{196}3$.</div>
+  <div class="step"><b>Step 3.</b> $a^2=3b^2=196$. Therefore $a^2-b^2=196-\\frac{196}3=\\frac{392}3$.</div>`},
+ {t:"Worked example 3 · JEE Main 2021 PYQ (equal intercepts logic)", h:`
+  <p>Find the $y$-intercept of the line through $(2,3)$ with $x$-intercept $4$.</p>
+  <div class="step"><b>Step 1.</b> Two points on the line: $(2,3)$ and $(4,0)$.</div>
+  <div class="step"><b>Step 2.</b> Slope $=\\frac{3-0}{2-4}=-\\frac32$. Equation $y=-\\frac32(x-4)$, so $3x+2y-12=0$.</div>
+  <div class="step"><b>Step 3.</b> Put $x=0$: $y=6$. The $y$-intercept is $6$.</div>`}
+],
+3: [
+ {t:"Worked example 1 · JEE Main 2024 PYQ (distance measured parallel to a line)", h:`
+  <p>$A(a,b)$, $B(3,4)$, $C(-6,-8)$ are the centroid, circumcentre and orthocentre. Find the distance of $P(2a+3,7b+5)$ from $2x+3y-4=0$, measured parallel to $x-2y-1=0$.</p>
+  <div class="step"><b>Step 1.</b> Use $G=\\frac{H+2O}{3}$: $G=\\frac{(-6,-8)+2(3,4)}3=(0,0)$. So $a=b=0$ and $P=(3,5)$.</div>
+  <div class="step"><b>Step 2.</b> Direction of $x-2y-1=0$ is $(2,1)$. Points $P+t(2,1)$ meet $2x+3y=4$ when $2(3+2t)+3(5+t)=4$, so $t=-\\frac{17}7$.</div>
+  <div class="step"><b>Step 3.</b> Distance $=|t|\\sqrt{2^2+1^2}=\\frac{17}7\\sqrt5$.</div>`},
+ {t:"Worked example 2 · JEE Main 2023 PYQ (angle bisectors)", h:`
+  <p>Find the bisectors of the lines $2x^2+xy-3y^2=0$.</p>
+  <div class="step"><b>Step 1.</b> Factor: $2x^2+xy-3y^2=(2x+3y)(x-y)$.</div>
+  <div class="step"><b>Step 2.</b> Bisectors satisfy $\\frac{2x+3y}{\\sqrt{13}}=\\pm\\frac{x-y}{\\sqrt2}$.</div>
+  <div class="step"><b>Step 3.</b> Square: $\\frac{(2x+3y)^2}{13}=\\frac{(x-y)^2}{2}$, i.e. $2(2x+3y)^2=13(x-y)^2$.</div>
+  <div class="step"><b>Step 4.</b> Expand: $8x^2+24xy+18y^2=13x^2-26xy+13y^2$, so $-5x^2+50xy+5y^2=0$, i.e. $x^2-y^2-10xy=0$.</div>`},
+ {t:"Worked example 3 · JEE Main 2019 PYQ (incentre of a right triangle)", h:`
+  <p>Incentre of $\\triangle OAB$ where $3x+4y=24$ meets the axes at $A$ and $B$.</p>
+  <div class="step"><b>Step 1.</b> $A=(8,0)$, $B=(0,6)$, so $AB=10$ and the triangle is right-angled at $O$.</div>
+  <div class="step"><b>Step 2.</b> Inradius $r=\\frac{8+6-10}2=2$.</div>
+  <div class="step"><b>Step 3.</b> In a right angle at the origin, the incentre is $(r,r)=(2,2)$.</div>`}
+],
+4: [
+ {t:"Worked example 1 · JEE Main 2025 style (intersection and concurrency)", h:`
+  <p>Find $k$ so that $x+3y-5=0$, $3x-ky-1=0$ and $5x+2y-12=0$ are concurrent (JEE Adv 2008).</p>
+  <div class="step"><b>Step 1.</b> Solve the first and third lines: $x=5-3y$, so $5(5-3y)+2y=12$, giving $y=1$, $x=2$.</div>
+  <div class="step"><b>Step 2.</b> The point $(2,1)$ must lie on the second line: $6-k-1=0$.</div>
+  <div class="step"><b>Step 3.</b> $k=5$.</div>`},
+ {t:"Worked example 2 · JEE Main 2021 PYQ (diagonal of a parallelogram)", h:`
+  <p>Two sides of a parallelogram lie on $4x+5y=0$ and $7x+2y=0$. One diagonal is $11x+7y=9$. Which point does the other diagonal pass through?</p>
+  <div class="step"><b>Step 1.</b> The sides meet at the origin, which is a vertex. The vertices on the given diagonal are where it meets the two sides.</div>
+  <div class="step"><b>Step 2.</b> Solving gives the vertices $\\left(\\frac53,-\\frac43\\right)$ and $\\left(-\\frac23,\\frac73\\right)$.</div>
+  <div class="step"><b>Step 3.</b> The diagonals bisect each other. The other diagonal goes through the origin and the midpoint $\\left(\\frac12,\\frac12\\right)$, so it is $y=x$.</div>
+  <div class="step"><b>Step 4.</b> $(2,2)$ lies on $y=x$. Answer: option (B).</div>`}
+],
+5: [
+ {t:"Worked example 1 · JEE Main 2022 PYQ (reflection and bisector)", h:`
+  <p>A ray through $P(2,3)$ reflects on the $x$-axis at $A$, then passes through $Q(5,4)$. $R$ divides $AQ$ in $2:1$. $M$ is the foot of the perpendicular from $R$ to the bisector of $\\angle PAQ$. Find $7\\alpha+3\\beta$ for $M=(\\alpha,\\beta)$.</p>
+  <div class="step"><b>Step 1.</b> Reflect $P$ to $P'=(2,-3)$. Line $P'Q$ meets the $x$-axis at $A=\\left(\\frac{23}7,0\\right)$.</div>
+  <div class="step"><b>Step 2.</b> The incident and reflected rays make equal angles with the normal, so the bisector of $\\angle PAQ$ is the normal $x=\\frac{23}7$.</div>
+  <div class="step"><b>Step 3.</b> $R=\\frac{A+2Q}3=\\left(\\frac{31}7,\\frac83\\right)$.</div>
+  <div class="step"><b>Step 4.</b> Foot from $R$ to $x=\\frac{23}7$ is $M=\\left(\\frac{23}7,\\frac83\\right)$. Then $7\\alpha+3\\beta=23+8=31$.</div>`},
+ {t:"Worked example 2 · JEE Main 2021 PYQ (shortest path by reflection)", h:`
+  <p>A man goes from $P(-3,4)$ to the $x$-axis at $R$, then to $Q(0,2)$, in minimum time. Find $50(PR^2+RQ^2)$.</p>
+  <div class="step"><b>Step 1.</b> Minimum $PR+RQ$: reflect $Q$ in the $x$-axis to $Q'=(0,-2)$.</div>
+  <div class="step"><b>Step 2.</b> The straight line $PQ'$ meets the $x$-axis at $R=(-1,0)$.</div>
+  <div class="step"><b>Step 3.</b> $PR^2=2^2+4^2=20$ and $RQ^2=1^2+2^2=5$. So $50\\cdot25=1250$.</div>`}
+],
+6: [
+ {t:"Worked example 1 · JEE Main 2024 PYQ (locus from a pair of bisectors)", h:`
+  <p>The locus of a point equidistant from $x+2y+7=0$ and $2x-y+8=0$ is $x^2-y^2+2hxy+2gx+2fy+c=0$. Find $g+c+h-f$.</p>
+  <div class="step"><b>Step 1.</b> Equal distances give $x+2y+7=\\pm(2x-y+8)$: the lines $-x+3y-1=0$ and $3x+y+15=0$.</div>
+  <div class="step"><b>Step 2.</b> Multiply: $(-x+3y-1)(3x+y+15)=0$. Expand: $-3x^2+3y^2+8xy-18x+44y-15=0$.</div>
+  <div class="step"><b>Step 3.</b> Divide by $-3$: $x^2-y^2-\\frac83xy+6x-\\frac{44}3y+5=0$.</div>
+  <div class="step"><b>Step 4.</b> $2h=-\\frac83$, $2g=6$, $2f=-\\frac{44}3$, $c=5$. So $g+c+h-f=3+5-\\frac43+\\frac{22}3=14$.</div>`},
+ {t:"Worked example 2 · JEE Main 2022 PYQ (angle subtended at the origin)", h:`
+  <p>$A,A'$ lie on $y=2$ and both segments $AB$, $A'B$ subtend $\\frac\\pi4$ at the origin, $B=(2,3)$. Find $AA'$.</p>
+  <div class="step"><b>Step 1.</b> $\\tan\\theta_B=\\frac32$. The directions making $\\frac\\pi4$ with $OB$ have $\\tan=\\frac{3/2\\pm1}{1\\mp\\frac32}$, i.e. $-5$ and $\\frac15$.</div>
+  <div class="step"><b>Step 2.</b> On $y=2$, $x=2\\cot\\theta$: $\\cot=-\\frac15$ gives $x=-\\frac25$; $\\cot=5$ gives $x=10$.</div>
+  <div class="step"><b>Step 3.</b> $AA'=10+\\frac25=\\frac{52}5$.</div>`}
+]
+};
+
+/* ---------- theory and revision per session ---------- */
+const COURSE = {
+1: {
+ theory: `
+<h2>Step 1 · Distance between two points</h2>
+<p>For $A(x_1,y_1)$ and $B(x_2,y_2)$, $AB=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}$. It is Pythagoras applied to the horizontal and vertical differences. The distance is the same from $A$ to $B$ as from $B$ to $A$.</p>
+<div class="box thm"><span class="box-l">Key idea</span><p class="box-t">Squared distances avoid square roots</p><p>Compare $PA^2$ with $PB^2$ when a question asks about equal distances. This is often quicker than comparing distances.</p></div>
+<h2>Step 2 · Section formula</h2>
+<p>If $P$ divides $AB$ internally in the ratio $m:n$ (so $AP:PB=m:n$), then $P=\\left(\\frac{mx_2+nx_1}{m+n},\\frac{my_2+ny_1}{m+n}\\right)$. The weight $m$ goes with $B$, not $A$. For external division, use $m-n$ in the denominator.</p>
+<div class="box trap"><span class="box-l">Common mistake</span><p>Putting $m$ with $A$. Always write the ratio as $AP:PB$ first, then attach the weights.</p></div>
+<h2>Step 3 · Midpoint and centroid</h2>
+<p>The midpoint is the average of the two points. The centroid of a triangle is the average of its three vertices. The centroid divides each median in the ratio $2:1$.</p>
+<h2>Step 4 · Area and collinearity</h2>
+<p>For a triangle with vertices $(x_i,y_i)$, $\\Delta=\\frac12\\left|x_1(y_2-y_3)+x_2(y_3-y_1)+x_3(y_1-y_2)\\right|$. Three points are collinear exactly when this area is zero.</p>
+<h2>Step 5 · Circumcentre, orthocentre, incentre</h2>
+<p>The circumcentre is equidistant from the three vertices; find it as the intersection of two perpendicular bisectors. The orthocentre is where two altitudes meet. In a right triangle the orthocentre is the right-angle vertex. The incentre is $\\frac{aA+bB+cC}{a+b+c}$, where $a,b,c$ are the sides opposite $A,B,C$. For a right triangle with legs $p,q$ and hypotenuse $h$, the inradius is $\\frac{p+q-h}{2}$.</p>
+<div class="box tip"><span class="box-l">Exam tip</span><p>Use the Euler line relation $G=\\frac{H+2O}{3}$ for a triangle; it solves many orthocentre questions in one line.</p></div>`,
+ revision: `<ul><li>$AB=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}$</li><li>Internal section $AP:PB=m:n$: $P=\\left(\\frac{mx_2+nx_1}{m+n},\\frac{my_2+ny_1}{m+n}\\right)$</li><li>Centroid $=\\frac{\\sum\\text{vertices}}3$; $G=\\frac{H+2O}3$</li><li>Area $=\\frac12|x_1(y_2-y_3)+x_2(y_3-y_1)+x_3(y_1-y_2)|$</li><li>Collinear $\\iff$ area $=0$</li><li>Right triangle inradius $=\\frac{p+q-h}2$</li></ul>`
+},
+2: {
+ theory: `
+<h2>Step 1 · Slope</h2>
+<p>The slope of a line through $(x_1,y_1)$ and $(x_2,y_2)$ is $m=\\frac{y_2-y_1}{x_2-x_1}$. If the line makes angle $\\theta$ with the positive $x$-axis, then $m=\\tan\\theta$. For $ax+by+c=0$, the slope is $-\\frac ab$.</p>
+<h2>Step 2 · Forms of a line</h2>
+<ul><li>Point-slope: $y-y_1=m(x-x_1)$</li><li>Slope-intercept: $y=mx+c$ ($c$ is the $y$-intercept)</li><li>Two-point form: $\\frac{y-y_1}{y_2-y_1}=\\frac{x-x_1}{x_2-x_1}$</li><li>Intercept form: $\\frac xa+\\frac yb=1$ (intercepts $a$ and $b$)</li><li>General form: $ax+by+c=0$</li></ul>
+<h2>Step 3 · Parallel and perpendicular</h2>
+<p>Parallel lines have equal slopes. Perpendicular lines satisfy $m_1m_2=-1$. For $ax+by+c=0$, a parallel line is $ax+by+k=0$ and a perpendicular line is $bx-ay+k=0$. Only the constant changes, and it is found by substituting a point.</p>
+<div class="box trap"><span class="box-l">Common mistake</span><p>A vertical line has no slope. Check for $x=\\text{const}$ before dividing by $x_2-x_1$.</p></div>
+<h2>Step 4 · Intercepts and area</h2>
+<p>The intercepts of $ax+by=c$ are $\\frac ca$ on the $x$-axis and $\\frac cb$ on the $y$-axis. A line with intercepts $a,b$ forms a triangle of area $\\frac{|ab|}{2}$ with the axes.</p>
+<h2>Step 5 · Pair of straight lines</h2>
+<p>The homogeneous equation $ax^2+2hxy+by^2=0$ represents two lines through the origin. Its slopes $m_1,m_2$ satisfy $bm^2+2hm+a=0$, so $m_1+m_2=-\\frac{2h}{b}$ and $m_1m_2=\\frac ab$.</p>
+<div class="box tip"><span class="box-l">Exam tip</span><p>To factor $ax^2+bxy+cy^2$ quickly, find two numbers whose product is $ac$ and sum is $b$.</p></div>`,
+ revision: `<ul><li>$m=\\frac{y_2-y_1}{x_2-x_1}=\\tan\\theta$; $ax+by+c=0$ has slope $-\\frac ab$</li><li>$m_1m_2=-1$ for perpendicular lines</li><li>Intercept form $\\frac xa+\\frac yb=1$, area $\\frac{|ab|}2$</li><li>$ax^2+2hxy+by^2=0$: $m_1+m_2=-\\frac{2h}b$, $m_1m_2=\\frac ab$</li></ul>`
+},
+3: {
+ theory: `
+<h2>Step 1 · Distance from a point to a line</h2>
+<p>The perpendicular distance from $(x_1,y_1)$ to $ax+by+c=0$ is $d=\\frac{|ax_1+by_1+c|}{\\sqrt{a^2+b^2}}$. Put the point into the left side, take the absolute value, and divide by the length of the normal.</p>
+<h2>Step 2 · Distance between parallel lines</h2>
+<p>For $ax+by+c_1=0$ and $ax+by+c_2=0$, the distance is $\\frac{|c_1-c_2|}{\\sqrt{a^2+b^2}}$. Make the coefficients of $x$ and $y$ match first.</p>
+<div class="box trap"><span class="box-l">Common mistake</span><p>Using $3x+4y=5$ and $6x+8y=7$ together without matching them. Divide the second by $2$ first.</p></div>
+<h2>Step 3 · Angle between two lines</h2>
+<p>If $m_1,m_2$ are the slopes, the acute angle $\\theta$ satisfies $\\tan\\theta=\\left|\\frac{m_1-m_2}{1+m_1m_2}\\right|$. If $m_1m_2=-1$ the lines are perpendicular.</p>
+<h2>Step 4 · Bisectors of angles</h2>
+<p>The bisectors of the angles between $L_1=0$ and $L_2=0$ are $\\frac{L_1}{\\sqrt{a_1^2+b_1^2}}=\\pm\\frac{L_2}{\\sqrt{a_2^2+b_2^2}}$. To find the bisector of the angle containing a given point, choose the sign that matches the sign of $L_1$ and $L_2$ at that point.</p>
+<div class="box thm"><span class="box-l">Key idea</span><p class="box-t">Bisectors of $\\angle ABC$ use unit vectors</p><p>Add the unit vectors along $BA$ and $BC$; their sum points along the bisector.</p></div>`,
+ revision: `<ul><li>$d=\\frac{|ax_1+by_1+c|}{\\sqrt{a^2+b^2}}$</li><li>Parallel lines: $d=\\frac{|c_1-c_2|}{\\sqrt{a^2+b^2}}$ (same $a,b$)</li><li>$\\tan\\theta=\\left|\\frac{m_1-m_2}{1+m_1m_2}\\right|$</li><li>Bisectors: $\\frac{L_1}{\\sqrt{a_1^2+b_1^2}}=\\pm\\frac{L_2}{\\sqrt{a_2^2+b_2^2}}$</li></ul>`
+},
+4: {
+ theory: `
+<h2>Step 1 · Intersection of two lines</h2>
+<p>Solve the two equations together. Eliminate one variable, solve for the other, then substitute back. Two lines are parallel when they have no intersection and equal slopes.</p>
+<h2>Step 2 · Family of lines</h2>
+<p>Every line through the intersection of $L_1=0$ and $L_2=0$ can be written as $L_1+\\lambda L_2=0$. The extra condition (a point, a slope, or a parallel condition) fixes $\\lambda$.</p>
+<div class="box thm"><span class="box-l">Key idea</span><p class="box-t">To make the family pass through a point $P$, substitute $P$ and solve for $\\lambda$</p></div>
+<h2>Step 3 · Concurrency</h2>
+<p>Three lines $a_ix+b_iy+c_i=0$ are concurrent exactly when $\\begin{vmatrix}a_1&b_1&c_1\\\\a_2&b_2&c_2\\\\a_3&b_3&c_3\\end{vmatrix}=0$. In practice, find the intersection of two lines and substitute it into the third.</p>
+<h2>Step 4 · Parallel to an axis</h2>
+<p>$Ax+By+C=0$ is parallel to the $x$-axis when $A=0$, and parallel to the $y$-axis when $B=0$.</p>
+<div class="box tip"><span class="box-l">Exam tip</span><p>For a line through the intersection of $L_1$ and $L_2$ with a given slope, the family $L_1+\\lambda L_2$ turns the slope condition into an equation in $\\lambda$.</p></div>`,
+ revision: `<ul><li>Intersection: solve simultaneously</li><li>Family: $L_1+\\lambda L_2=0$</li><li>Concurrent $\\iff$ determinant $=0$, or substitute the intersection</li><li>Parallel: equal slopes; parallel to $x$-axis: no $x$-term</li></ul>`
+},
+5: {
+ theory: `
+<h2>Step 1 · Same side or opposite sides</h2>
+<p>Substitute the point into $f(x,y)=ax+by+c$. If two points give values with the same sign, they lie on the same side of the line. Opposite signs mean the line separates them. A zero value means the point lies on the line.</p>
+<div class="box trap"><span class="box-l">Common mistake</span><p>Thinking a point with value $0$ is on one side. It is on the line.</p></div>
+<h2>Step 2 · Image of a point in a line</h2>
+<p>The image $(x',y')$ of $(x_1,y_1)$ in $ax+by+c=0$ satisfies $\\frac{x'-x_1}a=\\frac{y'-y_1}b=-\\frac{2(ax_1+by_1+c)}{a^2+b^2}$. Special cases: in the $x$-axis, $y\\mapsto -y$; in $y=x$, $(x,y)\\mapsto(y,x)$; in $x=h$, $x\\mapsto 2h-x$.</p>
+<h2>Step 3 · Foot of the perpendicular</h2>
+<p>The foot is the midpoint of the point and its image: $\\text{Foot}=(x_1,y_1)-\\frac{ax_1+by_1+c}{a^2+b^2}(a,b)$.</p>
+<h2>Step 4 · Orthocentre</h2>
+<p>The orthocentre is where two altitudes meet. If one side is horizontal or vertical, its altitude is vertical or horizontal, which simplifies the calculation. Use $H=A+B+C-2O$ when the circumcentre $O$ is known.</p>
+<div class="box thm"><span class="box-l">Key idea</span><p class="box-t">The closest point of a line to a fixed point is the foot of the perpendicular</p><p>A moving point on a line is closest to the fixed point at the foot.</p></div>`,
+ revision: `<ul><li>Same side: same sign of $ax+by+c$</li><li>Image: $\\frac{x'-x_1}a=\\frac{y'-y_1}b=-\\frac{2(ax_1+by_1+c)}{a^2+b^2}$</li><li>Foot $=(x_1,y_1)-\\frac{ax_1+by_1+c}{a^2+b^2}(a,b)$</li><li>$H=A+B+C-2O$</li></ul>`
+},
+6: {
+ theory: `
+<h2>Step 1 · What a locus is</h2>
+<p>A locus is the set of all points satisfying a condition. Let $P(h,k)$ be a general point, write the condition in $h$ and $k$, then replace $h$ with $x$ and $k$ with $y$.</p>
+<h2>Step 2 · Standard loci</h2>
+<ul><li>Equidistant from a point and a line gives a parabola.</li><li>Sum of distances from two fixed points is constant: an ellipse.</li><li>Difference of distances is constant: a hyperbola.</li><li>Fixed distance from a fixed point: a circle.</li></ul>
+<h2>Step 3 · Equal intercepts</h2>
+<p>A line with equal intercepts either passes through the origin or has the form $x+y=a$. Through any point not on the axes there are exactly two such lines.</p>
+<div class="box trap"><span class="box-l">Common mistake</span><p>Forgetting the line through the origin. That line always has equal (zero) intercepts.</p></div>
+<h2>Step 4 · Minimum distance and area</h2>
+<p>When a quantity depends on a moving line, write it as a function of one variable and find its extreme value. For a line $ax+by=c$, the minimum of $x^2+y^2$ is $\\frac{c^2}{a^2+b^2}$.</p>
+<div class="box tip"><span class="box-l">Exam tip</span><p>Many JEE locus questions reduce to a quadratic in one variable. The vertex gives the answer.</p></div>`,
+ revision: `<ul><li>Locus: write the condition, replace $(h,k)$ by $(x,y)$</li><li>Sum of distances constant $\\Rightarrow$ ellipse; equal distance from point and line $\\Rightarrow$ parabola</li><li>Equal intercepts: through origin, or $x+y=a$</li><li>Minimum of $x^2+y^2$ on $ax+by=c$: $\\frac{c^2}{a^2+b^2}$</li></ul>`
+}
+};
+
+const SESSIONS = [
+ {id:1, unit:0, title:"Distance, section and area", sub:"Distance, section formula, centroid, area and circumcentre"},
+ {id:2, unit:1, title:"Slope and forms of a line", sub:"Slope, forms, intercepts, perpendicular lines and pairs of lines"},
+ {id:3, unit:2, title:"Distance of a point from a line and angles", sub:"Perpendicular distance, angles between lines and bisectors"},
+ {id:4, unit:3, title:"Families of lines and concurrency", sub:"Intersection, families through a point and concurrency"},
+ {id:5, unit:4, title:"Position of a point and reflection", sub:"Same side, images, feet of perpendiculars and orthocentre"},
+ {id:6, unit:5, title:"Locus and JEE problems", sub:"Standard loci, equal intercepts and minimum problems"}
 ];
+for (const s of SESSIONS) {
+  s.theory = COURSE[s.id].theory;
+  s.revision = COURSE[s.id].revision;
+  s.worked = WORKED[s.id];
+  const pool = POOL[s.id];
+  s.qs = pool.concat(buildPractice(s.id, CFG.perSession - pool.length));
+}
 
 /* ---------- engine ---------- */
 const $ = s => document.querySelector(s);
@@ -397,11 +593,14 @@ const pad = n => String(n).padStart(2, '0');
 const MATH = { delimiters: [{ left: '$$', right: '$$', display: true }, { left: '$', right: '$', display: false }], throwOnError: false };
 const typeset = el => { if (window.renderMathInElement) { try { renderMathInElement(el, MATH); } catch (e) {} } };
 const solvedCount = s => { const r = store['s' + s.id]; if (!r) return 0; return s.qs.filter((_, j) => r.st[j] === 'right' || r.st[j] === 'hint').length; };
-const totalSolved = () => S.reduce((a, s) => a + solvedCount(s), 0);
-const totalQs = () => S.reduce((a, s) => a + s.qs.length, 0);
-const curSession = () => { const m = location.hash.slice(1).match(/^s(\d+)(-practice)?$/); return m ? S.find(x => x.id === +m[1]) || null : null; };
-const isPractice = () => /-practice$/.test(location.hash.slice(1));
-
+const totalSolved = () => SESSIONS.reduce((a, s) => a + solvedCount(s), 0);
+const totalQs = () => SESSIONS.reduce((a, s) => a + s.qs.length, 0);
+function parseRoute() {
+  const m = location.hash.slice(1).match(/^s(\d+)(?:-(practice|lab))?$/);
+  if (!m) return null;
+  const s = SESSIONS.find(x => x.id === +m[1]);
+  return s ? { s, mode: m[2] || 'theory' } : null;
+}
 function parseNum(s) {
   s = String(s || '').trim().replace(/\s+/g, '');
   if (!s) return NaN;
@@ -414,17 +613,17 @@ function showError(msg) { mount(`<a class="back" href="#">← All sessions</a><d
 
 function home() {
   const done = totalSolved(), tot = totalQs();
-  let h = `<section class="hero"><p class="eyebrow">Class 11 · JEE Main and JEE Advanced PYQs</p><h1>Straight <span>Lines</span></h1>
-  <p class="lede">Questions come from the Straight Lines module. Each one is labelled with its exam and year where the module gives it. Hints and full solutions are available at any time.</p>
+  let h = `<section class="hero"><p class="eyebrow">Class 11 · JEE Main and JEE Advanced · Chapter course</p><h1>Straight <span>Lines</span></h1>
+  <p class="lede">Six sessions in chapter order. Each has theory with the teaching steps, worked examples from your module, a revision sheet, 25 practice questions, and an interactive lab where you can move points and watch the results change.</p>
   <div class="overall"><span class="lbl">Overall</span><div class="bar"><i style="width:${tot ? Math.round(100 * done / tot) : 0}%"></i></div><span class="num">${done} / ${tot}</span></div></section>`;
   CFG.units.forEach((u, ui) => {
-    const ss = S.filter(s => s.unit === ui);
+    const ss = SESSIONS.filter(s => s.unit === ui);
     if (!ss.length) return;
     h += `<section class="unit"><h2 class="unit-h"><span>Unit ${ui + 1}</span>${u}</h2><div class="cards">`;
     ss.forEach(s => {
       const n = s.qs.length, ok = solvedCount(s);
       h += `<a class="scard" href="#s${s.id}"><span class="snum">Session ${pad(s.id)}</span><span class="stitle">${s.title}</span><span class="ssub">${s.sub}</span>
-      <span class="prog"><span class="bar"><i style="width:${n ? Math.round(100 * ok / n) : 0}%"></i></span>${ok} / ${n}</span></a>`;
+      <span class="prog"><span class="bar"><i style="width:${Math.round(100 * ok / n)}%"></i></span>${ok} / ${n}</span></a>`;
     });
     h += `</div></section>`;
   });
@@ -432,17 +631,18 @@ function home() {
 }
 
 function pagerHTML(s) {
-  const p = S.find(x => x.id === s.id - 1), n = S.find(x => x.id === s.id + 1);
+  const p = SESSIONS.find(x => x.id === s.id - 1), n = SESSIONS.find(x => x.id === s.id + 1);
   return `<div class="pager">${p ? `<a href="#s${p.id}">← ${p.title}</a>` : '<span></span>'}${n ? `<a href="#s${n.id}">${n.title} →</a>` : '<span></span>'}</div>`;
 }
 function headHTML(s, tab) {
   return `<a class="back" href="#">← All sessions</a>
   <div class="shead"><p class="eyebrow">Session ${pad(s.id)}</p><h1>${s.title}</h1><p class="ssub2">${s.sub}</p></div>
-  <nav class="tabs"><a href="#s${s.id}" class="${tab === 'theory' ? 'on' : ''}">Theory</a><a href="#s${s.id}-practice" class="${tab === 'practice' ? 'on' : ''}">Practice · ${s.qs.length} questions</a></nav>`;
+  <nav class="tabs"><a href="#s${s.id}" class="${tab === 'theory' ? 'on' : ''}">Theory &amp; examples</a><a href="#s${s.id}-practice" class="${tab === 'practice' ? 'on' : ''}">Practice · ${s.qs.length}</a><a href="#s${s.id}-lab" class="${tab === 'lab' ? 'on' : ''}">Interactive lab</a></nav>`;
 }
 
-function theory(s) {
-  mount(headHTML(s, 'theory') + `<article class="theory">${s.theory.join('\n')}</article>
+function theoryView(s) {
+  const worked = s.worked.map(w => `<div class="revbox"><h3>${w.t}</h3>${w.h}</div>`).join('');
+  mount(headHTML(s, 'theory') + `<article class="theory">${s.theory}<h2>Worked examples from your module</h2>${worked}<h2>Revision sheet</h2><div class="revbox">${s.revision}</div></article>
   <div class="go"><p>Ready? Practise ${s.qs.length} questions.</p><a class="btn primary" href="#s${s.id}-practice">Start practice →</a></div>` + pagerHTML(s), true);
 }
 
@@ -452,7 +652,6 @@ function practice(s, anim) {
   const i = r.cur, q = s.qs[i], st = r.st[i], locked = !!st;
   const done = solvedCount(s), pct = Math.round(100 * done / s.qs.length);
   const dots = s.qs.map((x, j) => `<button class="dot l${x.l}${j === i ? ' cur' : ''}${r.st[j] ? ' ' + r.st[j] : ''}" data-act="go" data-arg="${j}" aria-label="Question ${j + 1}">${j + 1}</button>`).join('');
-
   let input;
   if (q.t === 'm') {
     input = `<div class="opts">${q.o.map((o, j) => {
@@ -465,25 +664,22 @@ function practice(s, anim) {
   } else {
     input = `<label class="nf"><span class="nl">Answer =</span><input id="num" inputmode="decimal" autocomplete="off" placeholder="e.g. 5 or 3/4" value="${r.val[i] || ''}" ${locked ? 'disabled' : ''}></label>`;
   }
-
   let fb = '';
   if (r.need) fb = `<div class="msg info">${q.t === 'm' ? 'Choose an option first.' : 'Type a number, a fraction like 3/4, or a decimal.'}</div>`;
   else if (st === 'right') fb = `<div class="msg good">Correct on the first try.</div>`;
   else if (st === 'hint') fb = `<div class="msg good">Correct. Hints and retries still count as solved.</div>`;
   else if (st === 'missed') fb = `<div class="msg bad">Solution shown. Review it, then come back to this question later.</div>`;
   else if (r.wrong[i]) fb = `<div class="msg bad">Not quite. Check your working, or open the hint.</div>`;
-
   const hintHTML = r.hint[i]
     ? `<div class="hint-box"><b>Hint</b>${q.h}</div>`
     : (locked ? '' : `<button class="btn ghost small" data-act="hint">💡 Show hint</button>`);
   const solHTML = r.sol[i]
     ? `<details class="sol" open><summary>Full solution</summary><div class="solbody">${q.x}</div></details>`
     : `<button class="btn ghost small" data-act="sol">Show full solution</button>`;
-
   mount(headHTML(s, 'practice') + `
   <div class="sprog"><span class="bar" style="flex:1"><i style="width:${pct}%"></i></span><span>${done} / ${s.qs.length} solved</span></div>
   <div class="dots">${dots}</div>
-  <p class="legend">Green solved · Amber solved with hint · Red solution viewed · Bar under each number shows level (green JEE Main, blue JEE Main hard, amber JEE Advanced)</p>
+  <p class="legend">Bar under each number shows level: blue JEE Main, amber JEE Main (hard), gold JEE Advanced.</p>
   <article class="qcard">
     <div class="qhead"><span class="qno">Question ${i + 1} of ${s.qs.length}</span><span class="qtype">${q.src} · ${LV[q.l]}</span></div>
     <div class="stem">${q.s}</div>
@@ -500,22 +696,20 @@ function practice(s, anim) {
     <button class="btn ghost" data-act="next" ${i === s.qs.length - 1 ? 'disabled' : ''}>Next →</button>
     <button class="linkbtn" data-act="reset">Reset session</button>
   </div>
-  <p class="hintline">Shortcuts: <span class="kbd">←</span> <span class="kbd">→</span> move · <span class="kbd">A</span>–<span class="kbd">D</span> choose · <span class="kbd">Enter</span> check</p>` + pagerHTML(s), anim);
+  <p class="hintline">Shortcuts: ← → move · A–D choose · Enter check</p>` + pagerHTML(s), anim);
 }
 
 function act(a, arg) {
-  const s = curSession();
-  if (!s) return;
+  const pr = parseRoute();
+  if (!pr) return;
+  const s = pr.s;
   const r = rec(s.id), i = r.cur, q = s.qs[i];
   const inp = document.getElementById('num');
   if (inp) r.val[i] = inp.value;
   const locked = !!r.st[i];
   r.need = false;
-
   switch (a) {
-    case 'pick':
-      if (locked) break;
-      r.sel[i] = arg; r.wrong[i] = false; break;
+    case 'pick': if (locked) break; r.sel[i] = arg; r.wrong[i] = false; break;
     case 'check': {
       if (locked) break;
       let ok;
@@ -527,14 +721,8 @@ function act(a, arg) {
         if (isNaN(v)) { r.need = true; break; }
         ok = Math.abs(v - q.a) <= 0.011;
       }
-      if (ok) {
-        r.st[i] = (!r.tries[i] && !r.hint[i]) ? 'right' : 'hint';
-        r.wrong[i] = false;
-      } else {
-        r.tries[i] = (r.tries[i] || 0) + 1;
-        r.wrong[i] = true;
-        if (r.tries[i] >= 2) { r.sol[i] = true; r.st[i] = 'missed'; }
-      }
+      if (ok) { r.st[i] = (!r.tries[i] && !r.hint[i]) ? 'right' : 'hint'; r.wrong[i] = false; }
+      else { r.tries[i] = (r.tries[i] || 0) + 1; r.wrong[i] = true; if (r.tries[i] >= 2) { r.sol[i] = true; r.st[i] = 'missed'; } }
       break;
     }
     case 'hint': r.hint[i] = true; break;
@@ -542,13 +730,106 @@ function act(a, arg) {
     case 'go': r.cur = arg; break;
     case 'next': r.cur = Math.min(s.qs.length - 1, i + 1); break;
     case 'prev': r.cur = Math.max(0, i - 1); break;
-    case 'reset':
-      if (confirm('Reset all progress for this session?')) store['s' + s.id] = null;
-      break;
+    case 'reset': if (confirm('Reset all progress for this session?')) store['s' + s.id] = null; break;
   }
   save();
   if (a === 'reset') { route(); return; }
   practice(s, false);
+}
+
+/* ---------- interactive lab ---------- */
+const LAB = { pts: { A: [-4, -2], B: [4, 3], C: [-1, 5], P: [3, -4] }, drag: null };
+const fmt = v => (Math.abs(v - Math.round(v)) < 1e-9 ? String(Math.round(v)) : (Math.round(v * 100) / 100).toString());
+function labReadouts(id, Pt) {
+  const A = LAB.pts.A, B = LAB.pts.B, C = LAB.pts.C, P = LAB.pts.P;
+  const rows = [];
+  const dx = B[0] - A[0], dy = B[1] - A[1], dAB = Math.hypot(dx, dy);
+  const slope = Math.abs(dx) < 1e-9 ? 'undefined (vertical)' : fmt(dy / dx);
+  const cross = (dx * (P[1] - A[1]) - dy * (P[0] - A[0]));
+  const distP = Math.abs(cross) / dAB;
+  const area = Math.abs((B[0] - A[0]) * (C[1] - A[1]) - (B[1] - A[1]) * (C[0] - A[0])) / 2;
+  const mid = [(A[0] + B[0]) / 2, (A[1] + B[1]) / 2];
+  const cen = [(A[0] + B[0] + C[0]) / 3, (A[1] + B[1] + C[1]) / 3];
+  const sec = [(A[0] + 2 * B[0]) / 3, (A[1] + 2 * B[1]) / 3];
+  const foot = [A[0] + dx * ((P[0] - A[0]) * dx + (P[1] - A[1]) * dy) / (dAB * dAB), A[1] + dy * ((P[0] - A[0]) * dx + (P[1] - A[1]) * dy) / (dAB * dAB)];
+  const refl = [2 * foot[0] - P[0], 2 * foot[1] - P[1]];
+  const eq = Math.abs(dx) < 1e-9 ? `x = ${fmt(A[0])}` : `y = ${fmt(dy / dx)}x ${(A[1] - dy / dx * A[0]) >= 0 ? '+' : '−'} ${fmt(Math.abs(A[1] - dy / dx * A[0]))}`;
+  const ang = (() => {
+    const ux = dx, uy = dy, vx = C[0] - P[0], vy = C[1] - P[1];
+    const a1 = Math.atan2(uy, ux), a2 = Math.atan2(vy, vx);
+    let d = Math.abs(a1 - a2) * 180 / Math.PI; d = d % 180; if (d > 90) d = 180 - d;
+    return fmt(d) + '°';
+  })();
+  const side = (Math.sign(cross) === Math.sign(dx * (C[1] - A[1]) - dy * (C[0] - A[0]))) ? 'same side' : 'opposite sides';
+  const ints = (() => {
+    const ex = C[0] - P[0], ey = C[1] - P[1];
+    const den = dx * (-ey) - dy * (-ex);
+    if (Math.abs(den) < 1e-9) return 'parallel (no intersection)';
+    const t = ((P[0] - A[0]) * (-ey) - (P[1] - A[1]) * (-ex)) / den;
+    return `(${fmt(A[0] + t * dx)}, ${fmt(A[1] + t * dy)})`;
+  })();
+  const add = (k, v) => rows.push(`<div class="row"><span class="k">${k}</span><span class="v">${v}</span></div>`);
+  add('Distance AB', fmt(dAB));
+  add('Midpoint of AB', `(${fmt(mid[0])}, ${fmt(mid[1])})`);
+  add('Point dividing AB 1:2 from A', `(${fmt(sec[0])}, ${fmt(sec[1])})`);
+  add('Line AB', eq);
+  add('Slope of AB', slope);
+  if (id === 1) { add('Area of triangle ABC', fmt(area)); add('Centroid of ABC', `(${fmt(cen[0])}, ${fmt(cen[1])})`); }
+  if (id === 2) { add('Equation of AB', eq); add('Slope of AB', slope); }
+  if (id === 3) { add('Distance of P from AB', fmt(distP)); add('Angle between AB and CP', ang); }
+  if (id === 4) { add('Intersection of AB and CP', ints); }
+  if (id === 5) { add('Foot of P on AB', `(${fmt(foot[0])}, ${fmt(foot[1])})`); add('Image of P in AB', `(${fmt(refl[0])}, ${fmt(refl[1])})`); add('C and P relative to AB', side); }
+  if (id === 6) { add('Foot of P on AB', `(${fmt(foot[0])}, ${fmt(foot[1])})`); add('Distance of P from AB', fmt(distP)); }
+  return rows.join('');
+}
+function renderLab(s) {
+  const hint = {
+    1: 'Move the points to see distances, midpoint, section and area change.',
+    2: 'Move A and B to see the slope and the equation of the line change.',
+    3: 'Move P and the line AB to see the perpendicular distance and the angle.',
+    4: 'Move the points so the lines AB and CP cross; read the intersection.',
+    5: 'Move P and see its foot and its image in the line AB.',
+    6: 'Move P, then the foot on AB traces the locus of perpendicular feet as P moves.'
+  }[s.id];
+  mount(headHTML(s, 'lab') + `<div class="labwrap"><canvas id="cv" width="560" height="560" aria-label="Interactive coordinate plane"></canvas><div class="readout" id="ro"></div></div>
+  <p class="hintline">Drag A, B, C and P. ${hint}</p>` + pagerHTML(s), false);
+  const cv = $('#cv'), ctx = cv.getContext('2d');
+  const W = cv.width, H = cv.height;
+  const px = x => (x + 10) / 20 * W, py = y => (10 - y) / 20 * H;
+  const toWorld = e => { const r = cv.getBoundingClientRect(); return [(e.clientX - r.left) / r.width * 20 - 10, 10 - (e.clientY - r.top) / r.height * 20]; };
+  function draw() {
+    ctx.clearRect(0, 0, W, H);
+    ctx.strokeStyle = 'rgba(151,163,189,.15)'; ctx.lineWidth = 1;
+    for (let v = -10; v <= 10; v++) { ctx.beginPath(); ctx.moveTo(px(v), 0); ctx.lineTo(px(v), H); ctx.stroke(); ctx.beginPath(); ctx.moveTo(0, py(v)); ctx.lineTo(W, py(v)); ctx.stroke(); }
+    ctx.strokeStyle = 'rgba(232,236,245,.55)'; ctx.lineWidth = 1.6;
+    ctx.beginPath(); ctx.moveTo(0, py(0)); ctx.lineTo(W, py(0)); ctx.moveTo(px(0), 0); ctx.lineTo(px(0), H); ctx.stroke();
+    const A = LAB.pts.A, B = LAB.pts.B, C = LAB.pts.C, P = LAB.pts.P;
+    const dx = B[0] - A[0], dy = B[1] - A[1], L = Math.hypot(dx, dy) || 1;
+    ctx.strokeStyle = '#5CCFC3'; ctx.lineWidth = 2.4;
+    ctx.beginPath(); ctx.moveTo(px(A[0] - 30 * dx / L), py(A[1] - 30 * dy / L)); ctx.lineTo(px(A[0] + 30 * dx / L), py(A[1] + 30 * dy / L)); ctx.stroke();
+    ctx.strokeStyle = 'rgba(245,181,74,.8)'; ctx.lineWidth = 1.6; ctx.setLineDash([6, 5]);
+    ctx.beginPath(); ctx.moveTo(px(C[0]), py(C[1])); ctx.lineTo(px(P[0]), py(P[1])); ctx.stroke(); ctx.setLineDash([]);
+    ctx.fillStyle = 'rgba(92,207,195,.12)'; ctx.beginPath(); ctx.moveTo(px(A[0]), py(A[1])); ctx.lineTo(px(B[0]), py(B[1])); ctx.lineTo(px(C[0]), py(C[1])); ctx.closePath(); ctx.fill();
+    const dot = (p, name, col) => { ctx.fillStyle = col; ctx.beginPath(); ctx.arc(px(p[0]), py(p[1]), 7, 0, 7 * Math.PI / 4 * 2); ctx.fill(); ctx.fillStyle = '#E8ECF5'; ctx.font = '700 14px system-ui'; ctx.fillText(name + ` (${fmt(p[0])}, ${fmt(p[1])})`, px(p[0]) + 10, py(p[1]) - 10); };
+    dot(A, 'A', '#5CCFC3'); dot(B, 'B', '#5CCFC3'); dot(C, 'C', '#8AA5FF'); dot(P, 'P', '#F5B54A');
+    $('#ro').innerHTML = labReadouts(s.id, P);
+  }
+  cv.addEventListener('pointerdown', e => {
+    const p = toWorld(e); let best = null, bd = 1e9;
+    for (const k in LAB.pts) { const q = LAB.pts[k]; const d = Math.hypot(q[0] - p[0], q[1] - p[1]); if (d < bd) { bd = d; best = k; } }
+    if (bd < 1.4) { LAB.drag = best; cv.setPointerCapture(e.pointerId); }
+  });
+  cv.addEventListener('pointermove', e => {
+    if (!LAB.drag) return;
+    const p = toWorld(e);
+    const x = Math.max(-10, Math.min(10, Math.round(p[0] * 2) / 2));
+    const y = Math.max(-10, Math.min(10, Math.round(p[1] * 2) / 2));
+    LAB.pts[LAB.drag] = [x, y];
+    draw();
+  });
+  const end = () => { LAB.drag = null; };
+  cv.addEventListener('pointerup', end); cv.addEventListener('pointercancel', end);
+  draw();
 }
 
 app.addEventListener('click', e => {
@@ -557,8 +838,9 @@ app.addEventListener('click', e => {
   act(b.dataset.act, b.dataset.arg !== undefined ? Number(b.dataset.arg) : undefined);
 });
 document.addEventListener('keydown', e => {
-  const s = curSession();
-  if (!s || !isPractice()) return;
+  const pr = parseRoute();
+  if (!pr || pr.mode !== 'practice') return;
+  const s = pr.s;
   if (e.target.tagName === 'INPUT') { if (e.key === 'Enter') { e.preventDefault(); act('check'); } return; }
   if (e.key === 'ArrowRight') act('next');
   else if (e.key === 'ArrowLeft') act('prev');
@@ -571,19 +853,24 @@ document.addEventListener('keydown', e => {
 
 function route() {
   try {
-    const s = curSession();
-    if (s) { isPractice() ? practice(s, true) : theory(s); }
-    else home();
-    $('#jump').value = s ? String(s.id) : '';
+    const pr = parseRoute();
+    if (pr) {
+      if (pr.mode === 'practice') practice(pr.s, true);
+      else if (pr.mode === 'lab') renderLab(pr.s);
+      else theoryView(pr.s);
+      $('#jump').value = String(pr.s.id);
+    } else {
+      home();
+      $('#jump').value = '';
+    }
   } catch (err) {
     console.error(err);
-    showError('This session could not be displayed. Try the All sessions link, or reset this session from the practice page.');
+    showError('This session could not be displayed. Use the All sessions link and reload the page.');
   }
   window.scrollTo({ top: 0, behavior: 'auto' });
 }
-
 const jump = $('#jump');
-jump.innerHTML = `<option value="">All sessions</option>` + S.map(s => `<option value="${s.id}">${pad(s.id)}. ${s.title}</option>`).join('');
+jump.innerHTML = `<option value="">All sessions</option>` + SESSIONS.map(s => `<option value="${s.id}">${pad(s.id)}. ${s.title}</option>`).join('');
 jump.addEventListener('change', () => { location.hash = jump.value ? 's' + jump.value : ''; });
 window.addEventListener('hashchange', route);
 route();
